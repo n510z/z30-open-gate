@@ -37,7 +37,7 @@ with tempfile.TemporaryDirectory() as temp:
     for name in ("t1_preview", "t2_preview", "t1_30", "t2_30"):
         hdr.append("static const uint8_t %s[%d]={0};" % (name, 376 if name.startswith("t1") else 148))
     (d / "local.inc").write_text("\n".join(hdr), "ascii")
-    for test in [lab / "guide_test.c", root / "tests/profiles.c", root / "tests/diagnostic.c"]:
+    for test in [lab / "guide_test.c", root / "tests/profiles.c", root / "tests/diagnostic.c", root / "tests/card.c"]:
         exe = d / (test.stem + (".exe" if os.name == "nt" else ""))
         subprocess.run([cc, "-std=c11", "-Wno-int-to-pointer-cast", "-Wno-pointer-to-int-cast",
                         "-I", sdk, "-I", d, test, "-o", exe], check=True)

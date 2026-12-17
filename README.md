@@ -40,6 +40,8 @@ Each run creates a folder under `.local/reports/`. In Finder, press **⌘⇧.** 
 
 [Diagnostics](diagnose.py) invokes [Save snapshot](diag/menu.c) through a host SDK test. A receiver queues the snapshot so the menu callback does no file I/O. The pinned SDK exposes only a read operation via [wl.file](lab/sdk-include/wl_services.h#L25-L33). Saving a report on the camera's SD card remains unimplemented.
 
+The [virtual card adapter](diag/card.h) defers the last snapshot to `A:\Z30\Z30TEST.BIN` until recording is idle. [Tests](tests/card.c) use in-memory file services and cover open failure, short write and close failure. The record contains 22 little-endian 32-bit integers in the same order as the report's `plans` fields. No physical SD test has been performed.
+
 ## Bench results
 
 | Profile | Check | Example |

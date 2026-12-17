@@ -26,3 +26,6 @@ lab/r5/sdk-*/
 lab/Z30-*/Z30/
 lab/Z30-*/alternate/
 .DS_Store
+lab/bench30/runs/
+lab/temp-s112-*/
+*.LOG

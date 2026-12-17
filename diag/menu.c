@@ -13,6 +13,9 @@ typedef struct { Plan selected; uint32_t flags,running,enabled,clip,spi_lines,sp
 typedef struct {uint32_t ver,bytes; int (*enqueue)(const Sample *sample);} Sink;
 static const Ops *og;
 static const Sink *sink;
+#ifndef TEST_WITH_R23
+#include "card.h"
+#endif
 
 static int snapshot(uint16_t id,uint32_t value,void *ctx){
     (void)ctx;
@@ -29,8 +32,14 @@ static const wl_menu_page_t diagnostics={sizeof(wl_menu_page_t),NULL,1,actions,s
 int wl_mod_init(const wl_core_api_t *api){
     og=wl_get_service(api,"n510z.og",3);
     sink=wl_get_service(api,"n510z.diag.host",1);
+#ifndef TEST_WITH_R23
+    if(!sink && virtual_board())sink=&deferred;
+#endif
     if(!og||!sink||og->ver!=3||og->bytes<sizeof(Ops)||sink->ver!=1||sink->bytes<sizeof(Sink)||
        !sink->enqueue||!og->plan||!og->flags||!og->running||!og->enabled||!og->clip||
        !og->spi_lines||!og->spi_start||!og->opens||!og->closes){og=NULL;sink=NULL;return 0;}
+#ifndef TEST_WITH_R23
+    if(sink==&deferred&&!wl_register_tick(api,500,flush_sample,NULL))return 0;
+#endif
     return wl_register_menu(api,&diagnostics);
 }
