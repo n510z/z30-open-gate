@@ -48,6 +48,7 @@ def digest(path):
 def diagnose():
     flags = ["--arm","--stock"] if args.full else []
     lines = run("Host build and replay","build.py",*flags)
+    run("C1.20 selector archive", "tests/bank.py")
     keys = "mode w h num den stride plane slot resize_w resize_h crop_w crop_h pyr1 pyr2 flags running enabled clip spi_lines spi_start opens closes".split()
     for line in lines:
         if line.startswith("PLAN "):

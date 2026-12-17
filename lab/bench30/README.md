@@ -15,3 +15,11 @@ The test leaves all mode bytes unchanged. It models lookup index 7, size 8 halfw
 Run `python lab/bench30/s112.py` for the table check and `python verify.py --video` for replay. With the complete private lab, `--run direct` reproduces the failure. `--run model --order 1` and `--run model --order 2` generate the two successful traces. The local scripts require the R4 files, R22 core, R23 working kit and SDK.
 
 [25p first](boot-1/capture.json) · [29.97p first](boot-2/capture.json) · [R22 baseline](../bench29/README.md)
+
+## Third-bank selector
+
+Run `python tests/bank.py` from the project root to check the [77 recorded cases](../../tests/bank_cases.json). With the exact R4 preview image and Unicorn, `python tests/bank.py private/EG209020.BIN` executes the C1.20 routine again in isolation. Input identity is checked by SHA-256. The final transfer device is simulated. No camera connection is made.
+
+For request 6 the test supplies ten synthetic sizes for each of seven indices from 7 to 13. Each count is in halfwords and transfer lengths round up to 16 bytes. The routine accepts 63 nonzero cases and rejects seven zero counts, six out-of-range indices and one absent bank. These results cannot determine which entry an actual body selects.
+
+The corresponding Z50 YA routine checks 15 indices from 16 to 30. A card capture confirmed 24 mode records and eight blocks from the second bank. Third-bank contents remain unknown. A separate Z50 SENSOR SIZES experiment produced no log and a possible reboot. It has been disabled and is excluded here. Do not assume that indices or bank contents are interchangeable between bodies.
