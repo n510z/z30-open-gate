@@ -1,0 +1,2527 @@
+{
+ "scope": "Native type-to-record selectors, stock Z30 and stock Z50 vs YA. Z30 route is a stand-alone ARM test function. No TG/SPI writes or assumption about Z30 per-body record contents.",
+ "Z30table": "0x11c57c5b",
+ "Z50table": "0x119a9f2e",
+ "cases": [
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 13,
+   "YA": 13
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 12,
+   "YA": 12
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 13,
+   "YA": 13
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 12,
+   "YA": 12
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 5,
+   "selected": 5
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 7,
+   "selected": 7
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 13,
+   "YA": 13
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 4,
+   "selected": 4
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 6,
+   "selected": 6
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 12,
+   "YA": 12
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 13,
+   "YA": 13
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 12,
+   "YA": 12
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 0,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 1,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 2,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 3,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 4,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 5,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 6,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 21,
+   "YA": 21
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 7,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 8,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 9,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 10,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 11,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 12,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 0,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 1,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 2,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 3,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 4,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 5,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 6,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 20,
+   "YA": 20
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 7,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 8,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 9,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 10,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 11,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 12,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 0,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 1,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 2,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 3,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 4,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 5,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 6,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 21,
+   "YA": 21
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 7,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 8,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 9,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 10,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 11,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 12,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 0,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 1,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 2,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 3,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 4,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 5,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 6,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 20,
+   "YA": 20
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 7,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 8,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 9,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 10,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 11,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 12,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 0,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 5,
+   "selected": 5
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 1,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 7,
+   "selected": 7
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 2,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 3,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 4,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 5,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 6,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 21,
+   "YA": 21
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 7,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 8,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 9,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 10,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 11,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 12,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 0,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 4,
+   "selected": 4
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 1,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 6,
+   "selected": 6
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 2,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 3,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 4,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 5,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 6,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 20,
+   "YA": 20
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 7,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 8,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 9,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 10,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 11,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 12,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 0,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 1,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 2,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 3,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 4,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 5,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 6,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 21,
+   "YA": 21
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 7,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 8,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 9,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 10,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 11,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 12,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 0,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 1,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 2,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 3,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 4,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 5,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 6,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 20,
+   "YA": 20
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 7,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 8,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 9,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 10,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 11,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 1,
+   "z30_type": 12,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 13,
+   "YA": 13
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 0,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 12,
+   "YA": 12
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 0,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 13,
+   "YA": 13
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 1,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 12,
+   "YA": 12
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 1,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 5,
+   "selected": 5
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 7,
+   "selected": 7
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 13,
+   "YA": 13
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 2,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 4,
+   "selected": 4
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 6,
+   "selected": 6
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 12,
+   "YA": 12
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 2,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 1,
+   "selected": 1
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 3,
+   "selected": 3
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 9,
+   "selected": 9
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 11,
+   "selected": 11
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 13,
+   "selected": 13,
+   "YA": 13
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 15,
+   "selected": 15
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 17,
+   "selected": 17
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 19,
+   "selected": 19
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 21,
+   "selected": 21
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 22,
+   "selected": 22
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 3,
+   "word8c": 0,
+   "stock": 23,
+   "selected": 23
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 0,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 1,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 2,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 0,
+   "selected": 0
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 3,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 2,
+   "selected": 2
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 4,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 8,
+   "selected": 8
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 5,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 10,
+   "selected": 10
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 6,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 12,
+   "selected": 12,
+   "YA": 12
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 7,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 14,
+   "selected": 14
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 8,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 16,
+   "selected": 16
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 9,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 18,
+   "selected": 18
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 10,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 20,
+   "selected": 20
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 11,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  },
+  {
+   "OGT1": 0,
+   "z30_type": 12,
+   "byte25": 3,
+   "word8c": 1,
+   "stock": 65535,
+   "selected": 65535
+  }
+ ]
+}

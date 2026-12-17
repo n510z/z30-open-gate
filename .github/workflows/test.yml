@@ -1,0 +1,24 @@
+name: PC-only Z30 checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  host:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python diagnose.py
+      - run: python lab/bench30/s112.py
+      - run: python verify.py --r22
+      - run: python -m pip install -r requirements.txt
+      - run: python verify.py --video
+      - run: python tests/check_docs.py

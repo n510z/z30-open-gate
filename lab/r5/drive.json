@@ -1,0 +1,114 @@
+{
+  "module": "21d7be541baf3e3941a115eff355730349599122945d613b7c8fd8ad5e71856c",
+  "scope": "CPU data addresses and synthetic 24-byte input stopped before SPI. No real transactions.",
+  "z50": [
+    [
+      926912,
+      931520
+    ],
+    [
+      928960,
+      931520
+    ]
+  ],
+  "ya": [
+    [
+      926912,
+      931520
+    ],
+    [
+      928960,
+      931520
+    ]
+  ],
+  "z30": [
+    [
+      926912,
+      931520
+    ],
+    [
+      928960,
+      931520
+    ]
+  ],
+  "cases": [
+    {
+      "choice": 0,
+      "request": 6,
+      "records": [
+        13,
+        12
+      ],
+      "serial_offset": "0xe24c0",
+      "lengths_offset": "0xe36c0",
+      "fixture_lines": 3174,
+      "isp_lines": 3174,
+      "recorder": [
+        3840,
+        2160,
+        1001,
+        30000,
+        0,
+        15
+      ],
+      "command": [
+        308,
+        3174
+      ],
+      "synthetic_TG": 3174,
+      "coherent": true
+    },
+    {
+      "choice": 1,
+      "request": 6,
+      "records": [
+        21,
+        20
+      ],
+      "serial_offset": "0xe24c0",
+      "lengths_offset": "0xe36c0",
+      "fixture_lines": 3174,
+      "isp_lines": 3780,
+      "recorder": [
+        3840,
+        2560,
+        1000,
+        25000,
+        0,
+        12
+      ],
+      "command": [
+        2,
+        3780
+      ],
+      "synthetic_TG": 3780,
+      "coherent": true
+    },
+    {
+      "choice": 2,
+      "request": 6,
+      "records": [
+        21,
+        20
+      ],
+      "serial_offset": "0xe24c0",
+      "lengths_offset": "0xe36c0",
+      "fixture_lines": 3174,
+      "isp_lines": 3780,
+      "recorder": [
+        3216,
+        2160,
+        1001,
+        30000,
+        0,
+        15
+      ],
+      "command": [
+        2,
+        3780
+      ],
+      "synthetic_TG": 3780,
+      "coherent": true
+    }
+  ]
+}

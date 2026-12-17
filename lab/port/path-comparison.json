@@ -1,0 +1,1500 @@
+{
+  "scope": "ARM functions on synthetic inputs, no physical timing, actual MOV or REC transition. C2 model is conditional, not a Z30 hardware measurement.",
+  "results": {
+    "Z50": {
+      "source": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+      "functions": [
+        "0x1011e0cc",
+        "0x1011b8e6",
+        "0x101271c4",
+        "0x102c4eda"
+      ],
+      "pools": [
+        {
+          "index": 27,
+          "addr": "0xf236ac00",
+          "end_exclusive": "0xf4575c00",
+          "length": 35696640,
+          "slot": 17848320,
+          "count_field": 0,
+          "flags": "0x700",
+          "kind": 104
+        },
+        {
+          "index": 45,
+          "addr": "0x8af00000",
+          "end_exclusive": "0xb987d000",
+          "length": 781701120,
+          "slot": 26056704,
+          "count_field": 30,
+          "flags": "0x701",
+          "kind": 104
+        },
+        {
+          "index": 46,
+          "addr": "0xb987d000",
+          "end_exclusive": "0xbb821000",
+          "length": 33177600,
+          "slot": 16588800,
+          "count_field": 0,
+          "flags": "0x700",
+          "kind": 104
+        }
+      ],
+      "selector": {
+        "(5, 0, 2)": [
+          [
+            5,
+            13
+          ],
+          [
+            5,
+            12
+          ]
+        ],
+        "(5, 0, 1)": [
+          [
+            7,
+            17
+          ],
+          [
+            7,
+            16
+          ]
+        ],
+        "(0, 0, 0)": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "(4, 0, 0)": [
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            8
+          ]
+        ]
+      },
+      "descriptors": [
+        {
+          "label": 0,
+          "skew": 0,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164260864,
+            2165249024
+          ],
+          "digest": "fcc233ab2ae1e7e992baec975260c80e6d3a95698798201a09c041389c6b63ca"
+        },
+        {
+          "label": 0,
+          "skew": 31,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 0,
+          "skew": 511,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 0,
+          "skew": 512,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 1,
+          "skew": 0,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164260864,
+            2166357504
+          ],
+          "digest": "97c0e54546a0fd0f456873c0d7d315e187581b6888981b2bec145ed7288fd5b5"
+        },
+        {
+          "label": 1,
+          "skew": 31,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 1,
+          "skew": 511,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 1,
+          "skew": 512,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 2,
+          "skew": 0,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164260864,
+            2172946176
+          ],
+          "digest": "09c51bc6a828f062c25adaf9bcc954532588f3626b7572ea171964c0534cf9ee"
+        },
+        {
+          "label": 2,
+          "skew": 31,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        },
+        {
+          "label": 2,
+          "skew": 511,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        },
+        {
+          "label": 2,
+          "skew": 512,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        }
+      ],
+      "mux": [
+        {
+          "options": [
+            0,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "a20989f1a1ff9cd5bc4ec9dde1bd652e345a2313bc6dc138035d8afa4348e166",
+          "value_at_428": 412,
+          "other_bytes": "8542979175a6aa73c290a229fd6139a3d08e3e70b4ba11356b1af8158c44ac8c"
+        },
+        {
+          "options": [
+            0,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        },
+        {
+          "options": [
+            1,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "3b0f86619e109f4408aff0035a5be8a63e2185151d0722939f69b6c154e4db16",
+          "value_at_428": 412,
+          "other_bytes": "e777f77e034e55553b094baf2ea73892974ee20ad6abda2bce55589be355b813"
+        },
+        {
+          "options": [
+            1,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "b2b898fdc0213bf4593c77da078054659509947cab23209a83c85e914d151b05",
+          "value_at_428": 0,
+          "other_bytes": "32734dd557449b8d6e33ed28a2d68b4edc8082287d52d973b3bce823f3195bac"
+        },
+        {
+          "options": [
+            2,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "d64398de9959bf16693bb0e8a39bcfa74080ebc7f7f2609408517d2235afbf14",
+          "value_at_428": 412,
+          "other_bytes": "eacbe493802c82fe1aac481e5af6eee936ee2138137554bd87cbb74889d099b4"
+        },
+        {
+          "options": [
+            2,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "da9db7a568bff8bd53512f63ed4a32cbdf789462f5e7a550ca574537d056ecca",
+          "value_at_428": 0,
+          "other_bytes": "9b3fd5bfed29811951ba312d1f6bbdd1adea1b859e0adafe5a44dd8dcc487ef9"
+        },
+        {
+          "options": [
+            3,
+            0
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        },
+        {
+          "options": [
+            3,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        }
+      ],
+      "geometry_counts": {
+        "(3980, 2240)": 8,
+        "(3976, 2236)": 8,
+        "(3980, 1120)": 5,
+        "(3984, 2176)": 2
+      }
+    },
+    "Z30": {
+      "source": "8a99ced2d8220729ba067587b0624bf30c81757abc5d728768134b1c7fd457fa",
+      "functions": [
+        "0x1013d7de",
+        "0x1013af94",
+        "0x1014688e",
+        "0x102ef402"
+      ],
+      "pools": [
+        {
+          "index": 27,
+          "addr": "0xf236ac00",
+          "end_exclusive": "0xf4575c00",
+          "length": 35696640,
+          "slot": 17848320,
+          "count_field": 0,
+          "flags": "0x700",
+          "kind": 104
+        },
+        {
+          "index": 44,
+          "addr": "0x8a600000",
+          "end_exclusive": "0xb8f7d000",
+          "length": 781701120,
+          "slot": 26056704,
+          "count_field": 30,
+          "flags": "0x701",
+          "kind": 104
+        },
+        {
+          "index": 45,
+          "addr": "0xb8f7d000",
+          "end_exclusive": "0xbaf21000",
+          "length": 33177600,
+          "slot": 16588800,
+          "count_field": 0,
+          "flags": "0x700",
+          "kind": 104
+        }
+      ],
+      "selector": {
+        "(5, 0, 2)": [
+          [
+            6,
+            13
+          ],
+          [
+            6,
+            12
+          ]
+        ],
+        "(5, 0, 1)": [
+          [
+            8,
+            17
+          ],
+          [
+            8,
+            16
+          ]
+        ],
+        "(0, 0, 0)": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "(4, 0, 0)": [
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "descriptors": [
+        {
+          "label": 0,
+          "skew": 0,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164260864,
+            2165249024
+          ],
+          "digest": "fcc233ab2ae1e7e992baec975260c80e6d3a95698798201a09c041389c6b63ca"
+        },
+        {
+          "label": 0,
+          "skew": 31,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 0,
+          "skew": 511,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 0,
+          "skew": 512,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 1,
+          "skew": 0,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164260864,
+            2166357504
+          ],
+          "digest": "97c0e54546a0fd0f456873c0d7d315e187581b6888981b2bec145ed7288fd5b5"
+        },
+        {
+          "label": 1,
+          "skew": 31,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 1,
+          "skew": 511,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 1,
+          "skew": 512,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 2,
+          "skew": 0,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164260864,
+            2172946176
+          ],
+          "digest": "09c51bc6a828f062c25adaf9bcc954532588f3626b7572ea171964c0534cf9ee"
+        },
+        {
+          "label": 2,
+          "skew": 31,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        },
+        {
+          "label": 2,
+          "skew": 511,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        },
+        {
+          "label": 2,
+          "skew": 512,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        }
+      ],
+      "mux": [
+        {
+          "options": [
+            0,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "0b075480d8cdc88ae412bf4dad59228eab9d7dc37c90a58c2450a6a01434c98e",
+          "value_at_428": 396,
+          "other_bytes": "8542979175a6aa73c290a229fd6139a3d08e3e70b4ba11356b1af8158c44ac8c"
+        },
+        {
+          "options": [
+            0,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        },
+        {
+          "options": [
+            1,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "f6d9f8839cb4840b9873a05bc53953080e6111546a68650228aea5d47f1a4d7e",
+          "value_at_428": 396,
+          "other_bytes": "e777f77e034e55553b094baf2ea73892974ee20ad6abda2bce55589be355b813"
+        },
+        {
+          "options": [
+            1,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "b2b898fdc0213bf4593c77da078054659509947cab23209a83c85e914d151b05",
+          "value_at_428": 0,
+          "other_bytes": "32734dd557449b8d6e33ed28a2d68b4edc8082287d52d973b3bce823f3195bac"
+        },
+        {
+          "options": [
+            2,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "da49254a9e5698d3517189538691035935fcc0288e36a868b8a8fb199903e16e",
+          "value_at_428": 396,
+          "other_bytes": "eacbe493802c82fe1aac481e5af6eee936ee2138137554bd87cbb74889d099b4"
+        },
+        {
+          "options": [
+            2,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "da9db7a568bff8bd53512f63ed4a32cbdf789462f5e7a550ca574537d056ecca",
+          "value_at_428": 0,
+          "other_bytes": "9b3fd5bfed29811951ba312d1f6bbdd1adea1b859e0adafe5a44dd8dcc487ef9"
+        },
+        {
+          "options": [
+            3,
+            0
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        },
+        {
+          "options": [
+            3,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        }
+      ],
+      "geometry_counts": {
+        "(3980, 2240)": 8,
+        "(3976, 2236)": 8,
+        "(3980, 1120)": 5,
+        "(3984, 2176)": 0
+      }
+    },
+    "R3": {
+      "source": "7413ca700b9839d62981030b95fe9e0c29d3cefa6116663b7880c25e1e1da7dd",
+      "functions": [
+        "0x1013d7de",
+        "0x1013af94",
+        "0x1014688e",
+        "0x102ef402"
+      ],
+      "pools": [
+        {
+          "index": 27,
+          "addr": "0xf236ac00",
+          "end_exclusive": "0xf4575c00",
+          "length": 35696640,
+          "slot": 17848320,
+          "count_field": 0,
+          "flags": "0x700",
+          "kind": 104
+        },
+        {
+          "index": 44,
+          "addr": "0x8a600000",
+          "end_exclusive": "0xb8f7d000",
+          "length": 781701120,
+          "slot": 26056704,
+          "count_field": 30,
+          "flags": "0x701",
+          "kind": 104
+        },
+        {
+          "index": 45,
+          "addr": "0xb8f7d000",
+          "end_exclusive": "0xbaf21000",
+          "length": 33177600,
+          "slot": 16588800,
+          "count_field": 0,
+          "flags": "0x700",
+          "kind": 104
+        }
+      ],
+      "selector": {
+        "(5, 0, 2)": [
+          [
+            6,
+            13
+          ],
+          [
+            6,
+            12
+          ]
+        ],
+        "(5, 0, 1)": [
+          [
+            8,
+            17
+          ],
+          [
+            8,
+            16
+          ]
+        ],
+        "(0, 0, 0)": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "(4, 0, 0)": [
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "descriptors": [
+        {
+          "label": 0,
+          "skew": 0,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164260864,
+            2165249024
+          ],
+          "digest": "fcc233ab2ae1e7e992baec975260c80e6d3a95698798201a09c041389c6b63ca"
+        },
+        {
+          "label": 0,
+          "skew": 31,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 0,
+          "skew": 511,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 0,
+          "skew": 512,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 1,
+          "skew": 0,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164260864,
+            2166357504
+          ],
+          "digest": "97c0e54546a0fd0f456873c0d7d315e187581b6888981b2bec145ed7288fd5b5"
+        },
+        {
+          "label": 1,
+          "skew": 31,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 1,
+          "skew": 511,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 1,
+          "skew": 512,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 2,
+          "skew": 0,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164260864,
+            2172946176
+          ],
+          "digest": "09c51bc6a828f062c25adaf9bcc954532588f3626b7572ea171964c0534cf9ee"
+        },
+        {
+          "label": 2,
+          "skew": 31,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        },
+        {
+          "label": 2,
+          "skew": 511,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        },
+        {
+          "label": 2,
+          "skew": 512,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        }
+      ],
+      "mux": [
+        {
+          "options": [
+            0,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "0b075480d8cdc88ae412bf4dad59228eab9d7dc37c90a58c2450a6a01434c98e",
+          "value_at_428": 396,
+          "other_bytes": "8542979175a6aa73c290a229fd6139a3d08e3e70b4ba11356b1af8158c44ac8c"
+        },
+        {
+          "options": [
+            0,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        },
+        {
+          "options": [
+            1,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "f6d9f8839cb4840b9873a05bc53953080e6111546a68650228aea5d47f1a4d7e",
+          "value_at_428": 396,
+          "other_bytes": "e777f77e034e55553b094baf2ea73892974ee20ad6abda2bce55589be355b813"
+        },
+        {
+          "options": [
+            1,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "b2b898fdc0213bf4593c77da078054659509947cab23209a83c85e914d151b05",
+          "value_at_428": 0,
+          "other_bytes": "32734dd557449b8d6e33ed28a2d68b4edc8082287d52d973b3bce823f3195bac"
+        },
+        {
+          "options": [
+            2,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "da49254a9e5698d3517189538691035935fcc0288e36a868b8a8fb199903e16e",
+          "value_at_428": 396,
+          "other_bytes": "eacbe493802c82fe1aac481e5af6eee936ee2138137554bd87cbb74889d099b4"
+        },
+        {
+          "options": [
+            2,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "da9db7a568bff8bd53512f63ed4a32cbdf789462f5e7a550ca574537d056ecca",
+          "value_at_428": 0,
+          "other_bytes": "9b3fd5bfed29811951ba312d1f6bbdd1adea1b859e0adafe5a44dd8dcc487ef9"
+        },
+        {
+          "options": [
+            3,
+            0
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        },
+        {
+          "options": [
+            3,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        }
+      ],
+      "geometry_counts": {
+        "(3980, 2240)": 8,
+        "(3976, 2236)": 8,
+        "(3980, 1120)": 5,
+        "(3984, 2176)": 0
+      }
+    },
+    "YA": {
+      "source": "9f2e6e8975db9da71ddf1c17e400897c24821709c1e769c7a0ee1841126ba139",
+      "functions": [
+        "0x1011e0cc",
+        "0x1011b8e6",
+        "0x101271c4",
+        "0x102c4eda"
+      ],
+      "pools": [
+        {
+          "index": 27,
+          "addr": "0xb0364000",
+          "end_exclusive": "0xb3100000",
+          "length": 47824896,
+          "slot": 23912448,
+          "count_field": 0,
+          "flags": "0x700",
+          "kind": 104
+        },
+        {
+          "index": 45,
+          "addr": "0x8af00000",
+          "end_exclusive": "0xb0364000",
+          "length": 625360896,
+          "slot": 26056704,
+          "count_field": 24,
+          "flags": "0x701",
+          "kind": 104
+        },
+        {
+          "index": 46,
+          "addr": "0xb8821000",
+          "end_exclusive": "0xbb821000",
+          "length": 50331648,
+          "slot": 25165824,
+          "count_field": 0,
+          "flags": "0x700",
+          "kind": 104
+        }
+      ],
+      "selector": {
+        "(5, 0, 2)": [
+          [
+            5,
+            13
+          ],
+          [
+            5,
+            12
+          ]
+        ],
+        "(5, 0, 1)": [
+          [
+            7,
+            17
+          ],
+          [
+            7,
+            16
+          ]
+        ],
+        "(0, 0, 0)": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "(4, 0, 0)": [
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "YA OGT1": [
+          [
+            5,
+            21
+          ],
+          [
+            5,
+            20
+          ]
+        ]
+      },
+      "descriptors": [
+        {
+          "label": 0,
+          "skew": 0,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164260864,
+            2165249024
+          ],
+          "digest": "fcc233ab2ae1e7e992baec975260c80e6d3a95698798201a09c041389c6b63ca"
+        },
+        {
+          "label": 0,
+          "skew": 31,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 0,
+          "skew": 511,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 0,
+          "skew": 512,
+          "geometry": [
+            1280,
+            768,
+            1280,
+            720
+          ],
+          "planes": [
+            2164261376,
+            2165249536
+          ],
+          "digest": "012d6e34290481223ecf01adf68688a14da88f5cd24bbba7812c8d9e497f6264"
+        },
+        {
+          "label": 1,
+          "skew": 0,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164260864,
+            2166357504
+          ],
+          "digest": "97c0e54546a0fd0f456873c0d7d315e187581b6888981b2bec145ed7288fd5b5"
+        },
+        {
+          "label": 1,
+          "skew": 31,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 1,
+          "skew": 511,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 1,
+          "skew": 512,
+          "geometry": [
+            1920,
+            1088,
+            1920,
+            1080
+          ],
+          "planes": [
+            2164261376,
+            2166358016
+          ],
+          "digest": "9e88964ea77f960b62f27fc8263b5cba65824279748483c7df00df2edfeb0674"
+        },
+        {
+          "label": 2,
+          "skew": 0,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164260864,
+            2172946176
+          ],
+          "digest": "09c51bc6a828f062c25adaf9bcc954532588f3626b7572ea171964c0534cf9ee"
+        },
+        {
+          "label": 2,
+          "skew": 31,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        },
+        {
+          "label": 2,
+          "skew": 511,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        },
+        {
+          "label": 2,
+          "skew": 512,
+          "geometry": [
+            3984,
+            2176,
+            3840,
+            2160
+          ],
+          "planes": [
+            2164261376,
+            2172946688
+          ],
+          "digest": "507cc1c8b6fab8e40cc0e4bd86e0c383c32baa92b3b191dbdd19851b20da362f"
+        }
+      ],
+      "mux": [
+        {
+          "options": [
+            0,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "a20989f1a1ff9cd5bc4ec9dde1bd652e345a2313bc6dc138035d8afa4348e166",
+          "value_at_428": 412,
+          "other_bytes": "8542979175a6aa73c290a229fd6139a3d08e3e70b4ba11356b1af8158c44ac8c"
+        },
+        {
+          "options": [
+            0,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        },
+        {
+          "options": [
+            1,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "3b0f86619e109f4408aff0035a5be8a63e2185151d0722939f69b6c154e4db16",
+          "value_at_428": 412,
+          "other_bytes": "e777f77e034e55553b094baf2ea73892974ee20ad6abda2bce55589be355b813"
+        },
+        {
+          "options": [
+            1,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "b2b898fdc0213bf4593c77da078054659509947cab23209a83c85e914d151b05",
+          "value_at_428": 0,
+          "other_bytes": "32734dd557449b8d6e33ed28a2d68b4edc8082287d52d973b3bce823f3195bac"
+        },
+        {
+          "options": [
+            2,
+            0
+          ],
+          "rc": 0,
+          "context_sha": "d64398de9959bf16693bb0e8a39bcfa74080ebc7f7f2609408517d2235afbf14",
+          "value_at_428": 412,
+          "other_bytes": "eacbe493802c82fe1aac481e5af6eee936ee2138137554bd87cbb74889d099b4"
+        },
+        {
+          "options": [
+            2,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "da9db7a568bff8bd53512f63ed4a32cbdf789462f5e7a550ca574537d056ecca",
+          "value_at_428": 0,
+          "other_bytes": "9b3fd5bfed29811951ba312d1f6bbdd1adea1b859e0adafe5a44dd8dcc487ef9"
+        },
+        {
+          "options": [
+            3,
+            0
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        },
+        {
+          "options": [
+            3,
+            1
+          ],
+          "rc": 3,
+          "context_sha": "bb881fafd02aca70d3fa97a2191256281dc8880883980e2deff7cb03d3a84884",
+          "value_at_428": 0,
+          "other_bytes": "d933e47049117b234ab1f521e875ab2f3d376ba8c20a50313b4297fdcaa12a78"
+        }
+      ],
+      "geometry_counts": {
+        "(3980, 2240)": 8,
+        "(3976, 2236)": 8,
+        "(3980, 1120)": 5,
+        "(3984, 2176)": 2
+      }
+    }
+  },
+  "identical": {
+    "pyramid": {
+      "length": 240,
+      "sha256": "a0ae8b439b9acb0dab7553bad0972c983631b00fbe0dc6df29616b83aef1301f",
+      "Z50": "0x11369084",
+      "Z30": "0x11571cec"
+    },
+    "UHD": {
+      "length": 168,
+      "sha256": "1a1539f5f853ed0971725b1e35af95203a1be90ed13dae312fc6d07e2403c3d0",
+      "Z50": "0x106459cc",
+      "Z30": "0x10713154"
+    },
+    "TG": {
+      "length": 136,
+      "sha256": "c225d135bbe18b4abeda0d82d269725033c9ee9f1e19a2e786147995d4e91568",
+      "Z50": "0x100d97bc",
+      "Z30": "0x100c11a8"
+    }
+  },
+  "slot_model": {
+    "stock": 13028352,
+    "C2_2560": 15418368,
+    "delta": 2390016
+  },
+  "relative_layout_estimate": {
+    "scope": "Arithmetic only. Does not test all users or live allocations.",
+    "delta_bytes": 9437184,
+    "free_tail_if_same_slot_count": 156340224,
+    "ya_pool27_bytes": 47824896
+  },
+  "R3_modules": [
+    "GUIDES.PAT",
+    "SNAKE.PAT",
+    "LEVEL.PAT",
+    "DENDY.PAT"
+  ],
+  "Z50_XZ_reference_only": {
+    "sha": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+    "rows": [
+      "OG 3840x2560 25p",
+      "OG 3216x2160 30p"
+    ],
+    "steps": [
+      {
+        "label": "OG 3840x2560 25p",
+        "request": [
+          [
+            1,
+            5,
+            0
+          ]
+        ],
+        "target": 3
+      },
+      {
+        "label": "OG 3216x2160 30p",
+        "request": [
+          [
+            1,
+            4,
+            0
+          ]
+        ],
+        "target": 2
+      }
+    ]
+  },
+  "R3_marker_counts": {
+    "OGT1": 0,
+    "OG 3840": 0,
+    "OG 3216": 0
+  }
+}

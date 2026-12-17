@@ -1,0 +1,1333 @@
+{
+  "module": "30cc93bf51bd9b9087c9a2978bc70c4d60b6135ad3850ce690fc9e73cd71aa08",
+  "runs": [
+    {
+      "input": 4,
+      "rate": 5,
+      "branch": 0,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        2,
+        3780
+      ],
+      "period_us": 39989,
+      "lines_per_period": 5876,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          5
+        ],
+        [
+          "rate",
+          5
+        ],
+        [
+          "rate",
+          5
+        ],
+        [
+          "command",
+          7
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15,
+      "producer": "0x100f0ed0",
+      "mask": 1,
+      "route": 0,
+      "cached": 5,
+      "statuses": [
+        0,
+        0
+      ],
+      "message": "050004020002"
+    },
+    {
+      "input": 4,
+      "rate": 5,
+      "branch": 1,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        2,
+        3780
+      ],
+      "period_us": 39989,
+      "lines_per_period": 5876,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          5
+        ],
+        [
+          "rate",
+          5
+        ],
+        [
+          "rate",
+          5
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15,
+      "producer": "0x100f0ed0",
+      "mask": 1,
+      "route": 1,
+      "cached": 5,
+      "statuses": [
+        0,
+        0
+      ],
+      "message": "050004020002"
+    },
+    {
+      "input": 5,
+      "rate": 4,
+      "branch": 0,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        2,
+        3780
+      ],
+      "period_us": 33360,
+      "lines_per_period": 4902,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          4
+        ],
+        [
+          "rate",
+          4
+        ],
+        [
+          "rate",
+          4
+        ],
+        [
+          "command",
+          7
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15,
+      "producer": "0x100f0ed0",
+      "mask": 1,
+      "route": 0,
+      "cached": 4,
+      "statuses": [
+        0,
+        0
+      ],
+      "message": "050005020002"
+    },
+    {
+      "input": 5,
+      "rate": 4,
+      "branch": 1,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        2,
+        3780
+      ],
+      "period_us": 33360,
+      "lines_per_period": 4902,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          4
+        ],
+        [
+          "rate",
+          4
+        ],
+        [
+          "rate",
+          4
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15,
+      "producer": "0x100f0ed0",
+      "mask": 1,
+      "route": 1,
+      "cached": 4,
+      "statuses": [
+        0,
+        0
+      ],
+      "message": "050005020002"
+    },
+    {
+      "input": 4,
+      "rate": 5,
+      "branch": 0,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        2,
+        3780
+      ],
+      "period_us": 39989,
+      "lines_per_period": 5876,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          5
+        ],
+        [
+          "rate",
+          5
+        ],
+        [
+          "rate",
+          5
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15,
+      "producer": "0x100f15a2",
+      "mask": 32,
+      "route": 2,
+      "cached": 5,
+      "statuses": [
+        0,
+        0,
+        0
+      ],
+      "message": "050004020002"
+    },
+    {
+      "input": 4,
+      "rate": 5,
+      "branch": 1,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        2,
+        3780
+      ],
+      "period_us": 39989,
+      "lines_per_period": 5876,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          5
+        ],
+        [
+          "rate",
+          5
+        ],
+        [
+          "rate",
+          5
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15,
+      "producer": "0x100f15a2",
+      "mask": 32,
+      "route": 2,
+      "cached": 5,
+      "statuses": [
+        0,
+        0,
+        0
+      ],
+      "message": "050004020002"
+    },
+    {
+      "input": 5,
+      "rate": 4,
+      "branch": 0,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        2,
+        3780
+      ],
+      "period_us": 33360,
+      "lines_per_period": 4902,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          4
+        ],
+        [
+          "rate",
+          4
+        ],
+        [
+          "rate",
+          4
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15,
+      "producer": "0x100f15a2",
+      "mask": 32,
+      "route": 2,
+      "cached": 4,
+      "statuses": [
+        0,
+        0,
+        0
+      ],
+      "message": "050005020002"
+    },
+    {
+      "input": 5,
+      "rate": 4,
+      "branch": 1,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        2,
+        3780
+      ],
+      "period_us": 33360,
+      "lines_per_period": 4902,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          4
+        ],
+        [
+          "rate",
+          4
+        ],
+        [
+          "rate",
+          4
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15,
+      "producer": "0x100f15a2",
+      "mask": 32,
+      "route": 2,
+      "cached": 4,
+      "statuses": [
+        0,
+        0,
+        0
+      ],
+      "message": "050005020002"
+    }
+  ],
+  "guard": [
+    [
+      "0x0",
+      1,
+      0,
+      4063669248,
+      781701120
+    ],
+    [
+      "0x0",
+      2,
+      0,
+      4063669248,
+      781701120
+    ],
+    [
+      "0xc8500000",
+      1,
+      0,
+      4063669248,
+      781701120
+    ],
+    [
+      "0xc8500000",
+      2,
+      0,
+      4063669248,
+      781701120
+    ],
+    [
+      "0x55000000",
+      1,
+      1,
+      2946908160,
+      625360896
+    ],
+    [
+      "0x55000000",
+      2,
+      2,
+      2946908160,
+      625360896
+    ]
+  ],
+  "cycles": [
+    {
+      "v": 1,
+      "before": {
+        "input": 4,
+        "rate": 4,
+        "branch": 0,
+        "rows": [
+          12,
+          13
+        ],
+        "window": [
+          308,
+          3174
+        ],
+        "period_us": 33360,
+        "lines_per_period": 4902,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "command",
+            7
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            12
+          ],
+          [
+            "row",
+            13
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f0ed0",
+        "mask": 1,
+        "route": 0,
+        "cached": 4,
+        "statuses": [
+          0,
+          0
+        ],
+        "message": "050004020002"
+      },
+      "during": {
+        "input": 4,
+        "rate": 5,
+        "branch": 0,
+        "rows": [
+          20,
+          21
+        ],
+        "window": [
+          2,
+          3780
+        ],
+        "period_us": 39989,
+        "lines_per_period": 5876,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "command",
+            7
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            20
+          ],
+          [
+            "row",
+            21
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f0ed0",
+        "mask": 1,
+        "route": 0,
+        "cached": 5,
+        "statuses": [
+          0,
+          0
+        ],
+        "message": "050004020002"
+      },
+      "reset_codes": [
+        5,
+        5
+      ],
+      "after": {
+        "input": 4,
+        "rate": 4,
+        "branch": 1,
+        "rows": [
+          12,
+          13
+        ],
+        "window": [
+          308,
+          3174
+        ],
+        "period_us": 33360,
+        "lines_per_period": 4902,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            12
+          ],
+          [
+            "row",
+            13
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f0ed0",
+        "mask": 1,
+        "route": 1,
+        "cached": 4,
+        "statuses": [
+          0,
+          0
+        ],
+        "message": "050004020002"
+      }
+    },
+    {
+      "v": 1,
+      "before": {
+        "input": 4,
+        "rate": 4,
+        "branch": 0,
+        "rows": [
+          12,
+          13
+        ],
+        "window": [
+          308,
+          3174
+        ],
+        "period_us": 33360,
+        "lines_per_period": 4902,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            12
+          ],
+          [
+            "row",
+            13
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f15a2",
+        "mask": 32,
+        "route": 2,
+        "cached": 4,
+        "statuses": [
+          0,
+          0,
+          0
+        ],
+        "message": "050004020002"
+      },
+      "during": {
+        "input": 4,
+        "rate": 5,
+        "branch": 0,
+        "rows": [
+          20,
+          21
+        ],
+        "window": [
+          2,
+          3780
+        ],
+        "period_us": 39989,
+        "lines_per_period": 5876,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            20
+          ],
+          [
+            "row",
+            21
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f15a2",
+        "mask": 32,
+        "route": 2,
+        "cached": 5,
+        "statuses": [
+          0,
+          0,
+          0
+        ],
+        "message": "050004020002"
+      },
+      "reset_codes": [
+        5,
+        5
+      ],
+      "after": {
+        "input": 4,
+        "rate": 4,
+        "branch": 1,
+        "rows": [
+          12,
+          13
+        ],
+        "window": [
+          308,
+          3174
+        ],
+        "period_us": 33360,
+        "lines_per_period": 4902,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            12
+          ],
+          [
+            "row",
+            13
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f15a2",
+        "mask": 32,
+        "route": 2,
+        "cached": 4,
+        "statuses": [
+          0,
+          0,
+          0
+        ],
+        "message": "050004020002"
+      }
+    },
+    {
+      "v": 2,
+      "before": {
+        "input": 5,
+        "rate": 5,
+        "branch": 0,
+        "rows": [
+          12,
+          13
+        ],
+        "window": [
+          308,
+          3174
+        ],
+        "period_us": 39989,
+        "lines_per_period": 5876,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "command",
+            7
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            12
+          ],
+          [
+            "row",
+            13
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f0ed0",
+        "mask": 1,
+        "route": 0,
+        "cached": 5,
+        "statuses": [
+          0,
+          0
+        ],
+        "message": "050005020002"
+      },
+      "during": {
+        "input": 5,
+        "rate": 4,
+        "branch": 0,
+        "rows": [
+          20,
+          21
+        ],
+        "window": [
+          2,
+          3780
+        ],
+        "period_us": 33360,
+        "lines_per_period": 4902,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "command",
+            7
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            20
+          ],
+          [
+            "row",
+            21
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f0ed0",
+        "mask": 1,
+        "route": 0,
+        "cached": 4,
+        "statuses": [
+          0,
+          0
+        ],
+        "message": "050005020002"
+      },
+      "reset_codes": [
+        4,
+        4
+      ],
+      "after": {
+        "input": 5,
+        "rate": 5,
+        "branch": 1,
+        "rows": [
+          12,
+          13
+        ],
+        "window": [
+          308,
+          3174
+        ],
+        "period_us": 39989,
+        "lines_per_period": 5876,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            12
+          ],
+          [
+            "row",
+            13
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f0ed0",
+        "mask": 1,
+        "route": 1,
+        "cached": 5,
+        "statuses": [
+          0,
+          0
+        ],
+        "message": "050005020002"
+      }
+    },
+    {
+      "v": 2,
+      "before": {
+        "input": 5,
+        "rate": 5,
+        "branch": 0,
+        "rows": [
+          12,
+          13
+        ],
+        "window": [
+          308,
+          3174
+        ],
+        "period_us": 39989,
+        "lines_per_period": 5876,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            12
+          ],
+          [
+            "row",
+            13
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f15a2",
+        "mask": 32,
+        "route": 2,
+        "cached": 5,
+        "statuses": [
+          0,
+          0,
+          0
+        ],
+        "message": "050005020002"
+      },
+      "during": {
+        "input": 5,
+        "rate": 4,
+        "branch": 0,
+        "rows": [
+          20,
+          21
+        ],
+        "window": [
+          2,
+          3780
+        ],
+        "period_us": 33360,
+        "lines_per_period": 4902,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "rate",
+            4
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            20
+          ],
+          [
+            "row",
+            21
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f15a2",
+        "mask": 32,
+        "route": 2,
+        "cached": 4,
+        "statuses": [
+          0,
+          0,
+          0
+        ],
+        "message": "050005020002"
+      },
+      "reset_codes": [
+        4,
+        4
+      ],
+      "after": {
+        "input": 5,
+        "rate": 5,
+        "branch": 1,
+        "rows": [
+          12,
+          13
+        ],
+        "window": [
+          308,
+          3174
+        ],
+        "period_us": 39989,
+        "lines_per_period": 5876,
+        "line_parameter": 490,
+        "status": 0,
+        "events": [
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "rate",
+            5
+          ],
+          [
+            "command",
+            4
+          ],
+          [
+            "command",
+            5
+          ],
+          [
+            "command",
+            6
+          ],
+          [
+            "row",
+            12
+          ],
+          [
+            "row",
+            13
+          ]
+        ],
+        "transfers": 15,
+        "producer": "0x100f15a2",
+        "mask": 32,
+        "route": 2,
+        "cached": 5,
+        "statuses": [
+          0,
+          0,
+          0
+        ],
+        "message": "050005020002"
+      }
+    }
+  ]
+}

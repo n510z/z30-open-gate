@@ -1,0 +1,198 @@
+{
+  "scope": "Native Z30 MOVFS requests. File IO and muxer simulated. No footage or physical REC. Passive synthetic SPI packet.",
+  "build": {
+    "core": "07a5a232bc9064c8fb12028dccefe04e998bd571bccf62ab07fb85c23947c166",
+    "rom": "7413ca700b9839d62981030b95fe9e0c29d3cefa6116663b7880c25e1e1da7dd",
+    "module": "21d7be541baf3e3941a115eff355730349599122945d613b7c8fd8ad5e71856c",
+    "sites": [
+      {
+        "site": "0x102ad806",
+        "length": 10
+      },
+      {
+        "site": "0x102ad722",
+        "length": 10
+      },
+      {
+        "site": "0x1019d868",
+        "length": 8
+      },
+      {
+        "site": "0x102ca324",
+        "length": 8
+      },
+      {
+        "site": "0x102caaf4",
+        "length": 8
+      },
+      {
+        "site": "0x100cc7bc",
+        "length": 8
+      },
+      {
+        "site": "0x100cc3a2",
+        "length": 10
+      },
+      {
+        "site": "0x102b23a0",
+        "length": 8
+      },
+      {
+        "site": "0x101433cc",
+        "length": 8
+      },
+      {
+        "site": "0x10142c40",
+        "length": 8
+      },
+      {
+        "site": "0x10146b3a",
+        "length": 10
+      },
+      {
+        "site": "0x10146a06",
+        "length": 10
+      },
+      {
+        "site": "0x101469d0",
+        "length": 8
+      },
+      {
+        "site": "0x10145b84",
+        "length": 8
+      },
+      {
+        "site": "0x102ce01c",
+        "length": 8
+      },
+      {
+        "site": "0x102ac590",
+        "length": 8
+      },
+      {
+        "site": "0x10143f40",
+        "length": 8
+      },
+      {
+        "site": "0x101455a0",
+        "length": 8
+      },
+      {
+        "site": "0x10143e24",
+        "length": 8
+      },
+      {
+        "site": "0x10145238",
+        "length": 8
+      },
+      {
+        "site": "0x10146100",
+        "length": 8
+      },
+      {
+        "site": "0x101469ae",
+        "length": 10
+      },
+      {
+        "site": "0x102dfbfe",
+        "length": 10
+      },
+      {
+        "site": "0x1020bffc",
+        "length": 8
+      },
+      {
+        "site": "0x10146916",
+        "length": 10
+      },
+      {
+        "site": "0x100c11ba",
+        "length": 10
+      },
+      {
+        "site": "0x101208b0",
+        "length": 8
+      },
+      {
+        "site": "0x100f667c",
+        "length": 8
+      },
+      {
+        "site": "0x100f6650",
+        "length": 8
+      },
+      {
+        "site": "0x1013ffe8",
+        "length": 8
+      },
+      {
+        "site": "0x1013da14",
+        "length": 8
+      },
+      {
+        "site": "0x1013b096",
+        "length": 10
+      }
+    ],
+    "scope": "Unicorn evaluation only. No flashable firmware created."
+  },
+  "cases": [
+    {
+      "profile": 1,
+      "events": [
+        [
+          "open",
+          1,
+          "A:\\DCIM\\100NZ30\\DSC_0001.~OV"
+        ],
+        [
+          "open",
+          2,
+          "A:\\DCIM\\100NZ30\\DSC_0002.~OV"
+        ],
+        [
+          "close",
+          81
+        ],
+        [
+          "close",
+          82
+        ]
+      ],
+      "ring_first": false,
+      "spi_sample": [
+        308,
+        3174
+      ]
+    },
+    {
+      "profile": 2,
+      "events": [
+        [
+          "open",
+          1,
+          "A:\\DCIM\\100NZ30\\DSC_0001.~OV"
+        ],
+        [
+          "open",
+          2,
+          "A:\\DCIM\\100NZ30\\DSC_0002.~OV"
+        ],
+        [
+          "close",
+          81
+        ],
+        [
+          "close",
+          82
+        ]
+      ],
+      "ring_first": true,
+      "spi_sample": [
+        308,
+        3174
+      ]
+    }
+  ],
+  "failed_open_rejected": true
+}

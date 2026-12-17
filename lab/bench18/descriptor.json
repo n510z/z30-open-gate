@@ -1,0 +1,181 @@
+{
+  "module": "16de935e4d98d43b5fc7444d57970c9a1dee1d3192050038a06eb58ffb6cda3f",
+  "cases": [
+    {
+      "fields": "050200000004",
+      "parent": "000204",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 0,
+      "bytes": 148,
+      "message": "050004000002"
+    },
+    {
+      "fields": "050200000004",
+      "parent": "000204",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 1,
+      "bytes": 148,
+      "message": "050004000002"
+    },
+    {
+      "fields": "050200000005",
+      "parent": "000205",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 0,
+      "bytes": 148,
+      "message": "050005000002"
+    },
+    {
+      "fields": "050200000005",
+      "parent": "000205",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 1,
+      "bytes": 148,
+      "message": "050005000002"
+    },
+    {
+      "fields": "050200030004",
+      "parent": "010204",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 0,
+      "bytes": 148,
+      "message": "050004030002"
+    },
+    {
+      "fields": "050200030004",
+      "parent": "010204",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 1,
+      "bytes": 148,
+      "message": "050004030002"
+    },
+    {
+      "fields": "050200030005",
+      "parent": "010205",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 0,
+      "bytes": 148,
+      "message": "050005030002"
+    },
+    {
+      "fields": "050200030005",
+      "parent": "010205",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 1,
+      "bytes": 148,
+      "message": "050005030002"
+    },
+    {
+      "fields": "050200000004",
+      "parent": "020204",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 0,
+      "bytes": 148,
+      "message": "050004000002"
+    },
+    {
+      "fields": "050200000004",
+      "parent": "020204",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 1,
+      "bytes": 148,
+      "message": "050004000002"
+    },
+    {
+      "fields": "050200000005",
+      "parent": "020205",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 0,
+      "bytes": 148,
+      "message": "050005000002"
+    },
+    {
+      "fields": "050200000005",
+      "parent": "020205",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 1,
+      "bytes": 148,
+      "message": "050005000002"
+    },
+    {
+      "fields": "050200030004",
+      "parent": "030204",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 0,
+      "bytes": 148,
+      "message": "050004030002"
+    },
+    {
+      "fields": "050200030004",
+      "parent": "030204",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 1,
+      "bytes": 148,
+      "message": "050004030002"
+    },
+    {
+      "fields": "050200030005",
+      "parent": "030205",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 0,
+      "bytes": 148,
+      "message": "050005030002"
+    },
+    {
+      "fields": "050200030005",
+      "parent": "030205",
+      "publication": [
+        4096,
+        "0x101fc2d7"
+      ],
+      "branch": 1,
+      "bytes": 148,
+      "message": "050005030002"
+    }
+  ]
+}

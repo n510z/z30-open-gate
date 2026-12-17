@@ -1,0 +1,29 @@
+{
+  "core": "07a5a232bc9064c8fb12028dccefe04e998bd571bccf62ab07fb85c23947c166",
+  "module": "21d7be541baf3e3941a115eff355730349599122945d613b7c8fd8ad5e71856c",
+  "cases": [
+    {
+      "layout": 2,
+      "descriptors": 44,
+      "changed": []
+    },
+    {
+      "layout": 3,
+      "descriptors": 50,
+      "changed": []
+    },
+    {
+      "layout": 4,
+      "descriptors": 45,
+      "changed": []
+    },
+    {
+      "layout": 5,
+      "descriptors": 46,
+      "changed": [
+        27,
+        44
+      ]
+    }
+  ]
+}

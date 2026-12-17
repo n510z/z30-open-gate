@@ -1,0 +1,71 @@
+{
+  "rom": "7413ca700b9839d62981030b95fe9e0c29d3cefa6116663b7880c25e1e1da7dd",
+  "module": "a01b9a9100cd73d16d1acaee4e754a9c71f8b02a1d62278a7b7215db15fe81c0",
+  "sites": [
+    {
+      "site": "0x10143f40",
+      "length": 8
+    },
+    {
+      "site": "0x101455a0",
+      "length": 8
+    },
+    {
+      "site": "0x10143e24",
+      "length": 8
+    },
+    {
+      "site": "0x1014522e",
+      "length": 10
+    },
+    {
+      "site": "0x10146100",
+      "length": 8
+    },
+    {
+      "site": "0x101469ae",
+      "length": 10
+    },
+    {
+      "site": "0x102dfbfe",
+      "length": 10
+    },
+    {
+      "site": "0x1020bffc",
+      "length": 8
+    },
+    {
+      "site": "0x10146916",
+      "length": 10
+    },
+    {
+      "site": "0x100c11ba",
+      "length": 10
+    },
+    {
+      "site": "0x101208b0",
+      "length": 8
+    },
+    {
+      "site": "0x100f667c",
+      "length": 8
+    },
+    {
+      "site": "0x100f6650",
+      "length": 8
+    },
+    {
+      "site": "0x1013ffe8",
+      "length": 8
+    },
+    {
+      "site": "0x1013da14",
+      "length": 8
+    },
+    {
+      "site": "0x1013b096",
+      "length": 10
+    }
+  ],
+  "scope": "Unicorn evaluation only. No flashable firmware created."
+}

@@ -1,0 +1,24 @@
+--- a/qemu/nikon-z30-display.c
++++ b/qemu/nikon-z30-display.c
+@@ -3578,7 +3578,9 @@
+         const char *version = g_getenv("Z30_MODULE_HOST_VERSION");
+         const char *expected = "8a99ced2d8220729ba067587b0624bf30c81757abc5d728768134b1c7fd457fa";
+         gsize expected_length = 33939514;
+-        if (version) {
++        if (version && !strcmp(version,"embedded")) expected="171c4a48e8177fd7f9b25171e60b8115851efd60a14d608cc2a70b22d6a65238";
++        else if (version && !strcmp(version,"preview")) expected="7413ca700b9839d62981030b95fe9e0c29d3cefa6116663b7880c25e1e1da7dd";
++        else if (version) {
+             if (!strcmp(version,"1")) expected="231dbc03c11b47050b64c83b334c987c495ac104ac44896b759613f5a874c292";
+             else if (!strcmp(version,"2")) expected="0cd0d0c57b97fc364d7afc6682765218a4d28fe06473c98f4635799dd29ebea5";
+             else { error_report("Unknown diagnostic module host version"); exit(1); }
+--- a/tools/run.py
++++ b/tools/run.py
+@@ -11,6 +11,8 @@
+ STOCK_SIZE = 33939514
+ STOCK_HASH = '8a99ced2d8220729ba067587b0624bf30c81757abc5d728768134b1c7fd457fa'
+ HOST_HASHES = {
++    'preview': (33939514, '7413ca700b9839d62981030b95fe9e0c29d3cefa6116663b7880c25e1e1da7dd'),
++    'embedded': (33939514, '171c4a48e8177fd7f9b25171e60b8115851efd60a14d608cc2a70b22d6a65238'),
+     '1': (33958810, '231dbc03c11b47050b64c83b334c987c495ac104ac44896b759613f5a874c292'),
+     '2': (33958810, '0cd0d0c57b97fc364d7afc6682765218a4d28fe06473c98f4635799dd29ebea5'),
+ }

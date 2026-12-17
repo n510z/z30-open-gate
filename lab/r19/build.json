@@ -1,0 +1,184 @@
+{
+  "core": "924577769d7f0ab7ce0c4be33ee251814188999568a7838a86428c20e3c4cd9e",
+  "rom": "7413ca700b9839d62981030b95fe9e0c29d3cefa6116663b7880c25e1e1da7dd",
+  "module": "8bbe83f76910653e9643a3bf1d19ca74a143207cd542b4d19d9a2072c959d560",
+  "sites": [
+    {
+      "site": "0x10230ccc",
+      "length": 8
+    },
+    {
+      "site": "0x100b3650",
+      "length": 8
+    },
+    {
+      "site": "0x102c9c6a",
+      "length": 10
+    },
+    {
+      "site": "0x102ac544",
+      "length": 8
+    },
+    {
+      "site": "0x10285c2a",
+      "length": 10
+    },
+    {
+      "site": "0x102a1190",
+      "length": 8
+    },
+    {
+      "site": "0x100efa74",
+      "length": 8
+    },
+    {
+      "site": "0x10117378",
+      "length": 8
+    },
+    {
+      "site": "0x102ad806",
+      "length": 10
+    },
+    {
+      "site": "0x102a1270",
+      "length": 8
+    },
+    {
+      "site": "0x10117c30",
+      "length": 8
+    },
+    {
+      "site": "0x1019d868",
+      "length": 8
+    },
+    {
+      "site": "0x102ca324",
+      "length": 8
+    },
+    {
+      "site": "0x102caaf4",
+      "length": 8
+    },
+    {
+      "site": "0x102ca31a",
+      "length": 10
+    },
+    {
+      "site": "0x102cace0",
+      "length": 8
+    },
+    {
+      "site": "0x100cc7bc",
+      "length": 8
+    },
+    {
+      "site": "0x100f696a",
+      "length": 10
+    },
+    {
+      "site": "0x100cc3a2",
+      "length": 10
+    },
+    {
+      "site": "0x102b23a0",
+      "length": 8
+    },
+    {
+      "site": "0x101433cc",
+      "length": 8
+    },
+    {
+      "site": "0x10142c40",
+      "length": 8
+    },
+    {
+      "site": "0x10146b3a",
+      "length": 10
+    },
+    {
+      "site": "0x10146a06",
+      "length": 10
+    },
+    {
+      "site": "0x101469d0",
+      "length": 8
+    },
+    {
+      "site": "0x10145b84",
+      "length": 8
+    },
+    {
+      "site": "0x102ce01c",
+      "length": 8
+    },
+    {
+      "site": "0x102ac590",
+      "length": 8
+    },
+    {
+      "site": "0x10143f40",
+      "length": 8
+    },
+    {
+      "site": "0x101455a0",
+      "length": 8
+    },
+    {
+      "site": "0x10143e24",
+      "length": 8
+    },
+    {
+      "site": "0x10145238",
+      "length": 8
+    },
+    {
+      "site": "0x10146100",
+      "length": 8
+    },
+    {
+      "site": "0x101469ae",
+      "length": 10
+    },
+    {
+      "site": "0x102dfbfe",
+      "length": 10
+    },
+    {
+      "site": "0x1020bffc",
+      "length": 8
+    },
+    {
+      "site": "0x10146916",
+      "length": 10
+    },
+    {
+      "site": "0x100c11ba",
+      "length": 10
+    },
+    {
+      "site": "0x101208b0",
+      "length": 8
+    },
+    {
+      "site": "0x100f667c",
+      "length": 8
+    },
+    {
+      "site": "0x100f6650",
+      "length": 8
+    },
+    {
+      "site": "0x1013ffe8",
+      "length": 8
+    },
+    {
+      "site": "0x1013da14",
+      "length": 8
+    },
+    {
+      "site": "0x1013b096",
+      "length": 10
+    }
+  ],
+  "scope": "Unicorn evaluation only. No flashable firmware created."
+}

@@ -1,0 +1,606 @@
+{
+  "module": "86f0babd7035b279212f14d53122530353de05f099a12aa1a1935630c2679c1c",
+  "scope": "CPU data addresses and synthetic 24-byte input. Simulated SPI bus, conditional line parameter, no device IO.",
+  "z50": [
+    [
+      926912,
+      931520
+    ],
+    [
+      928960,
+      931520
+    ]
+  ],
+  "ya": [
+    [
+      926912,
+      931520
+    ],
+    [
+      928960,
+      931520
+    ]
+  ],
+  "z30": [
+    [
+      926912,
+      931520
+    ],
+    [
+      928960,
+      931520
+    ]
+  ],
+  "cases": [
+    {
+      "choice": 0,
+      "menu": {
+        "mods": [
+          "[On] N510Z Live Guides",
+          "[On] N510Z Snake",
+          "[On] N510Z LEVEL",
+          "[On] N510Z Dendy Lab",
+          "[On] N510Z Open Gate"
+        ],
+        "editing": [
+          [
+            "N510Z Open Gate 0.6",
+            "On"
+          ],
+          [
+            "Open Gate",
+            "< Stock >"
+          ],
+          [
+            "Apply profile",
+            ""
+          ],
+          [
+            "Reset to stock",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "selection": [
+          [
+            "N510Z Open Gate 0.6",
+            "On"
+          ],
+          [
+            "Open Gate",
+            "Stock"
+          ],
+          [
+            "Apply profile",
+            ""
+          ],
+          [
+            "Reset to stock",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "applied": true
+      },
+      "timing": [
+        {
+          "input": 4,
+          "rate": 4,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1152,
+          "count": 4902,
+          "line": 490,
+          "period_us": 33360,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100071805"
+          ]
+        },
+        {
+          "input": 4,
+          "rate": 4,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1344,
+          "count": 4902,
+          "line": 490,
+          "period_us": 33360,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100075607"
+          ]
+        },
+        {
+          "input": 4,
+          "rate": 4,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1536,
+          "count": 4902,
+          "line": 490,
+          "period_us": 33360,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100077508"
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "input": 6,
+          "rate": 6,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1152,
+          "count": 6128,
+          "line": 490,
+          "period_us": 41704,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100077d07"
+          ]
+        },
+        {
+          "input": 4,
+          "rate": 4,
+          "kind": 6,
+          "policy": 1,
+          "tv": 1152,
+          "count": 9804,
+          "line": 490,
+          "period_us": 66721,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "810007ab0e"
+          ]
+        },
+        {
+          "input": 5,
+          "rate": 5,
+          "kind": 5,
+          "policy": 0,
+          "tv": 1152,
+          "count": 2298,
+          "line": 490,
+          "period_us": 15639,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100070200"
+          ]
+        },
+        {
+          "input": 4,
+          "rate": 4,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1152,
+          "count": 4902,
+          "line": 490,
+          "period_us": 33360,
+          "status": 2,
+          "packets": [
+            "8100030000"
+          ]
+        }
+      ],
+      "transport": "8100000c2100000000000000003401660c00000000000000",
+      "bus_error": 2,
+      "request": 6,
+      "records": [
+        13,
+        12
+      ],
+      "serial_offset": "0xe24c0",
+      "lengths_offset": "0xe36c0",
+      "fixture_lines": 3174,
+      "isp_lines": 3174,
+      "recorder": [
+        3840,
+        2160,
+        1001,
+        30000,
+        0,
+        15
+      ],
+      "command": [
+        308,
+        3174
+      ],
+      "synthetic_TG": 3174,
+      "coherent": true
+    },
+    {
+      "choice": 1,
+      "menu": {
+        "mods": [
+          "[On] N510Z Live Guides",
+          "[On] N510Z Snake",
+          "[On] N510Z LEVEL",
+          "[On] N510Z Dendy Lab",
+          "[On] N510Z Open Gate"
+        ],
+        "editing": [
+          [
+            "N510Z Open Gate 0.6",
+            "On"
+          ],
+          [
+            "Open Gate",
+            "< 3840x2560 25p >"
+          ],
+          [
+            "Apply profile",
+            ""
+          ],
+          [
+            "Reset to stock",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "selection": [
+          [
+            "N510Z Open Gate 0.6",
+            "On"
+          ],
+          [
+            "Open Gate",
+            "3840x2560 25p"
+          ],
+          [
+            "Apply profile",
+            ""
+          ],
+          [
+            "Reset to stock",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "applied": true
+      },
+      "timing": [
+        {
+          "input": 4,
+          "rate": 5,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1152,
+          "count": 5876,
+          "line": 490,
+          "period_us": 39989,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "810007ff06"
+          ]
+        },
+        {
+          "input": 4,
+          "rate": 5,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1344,
+          "count": 5876,
+          "line": 490,
+          "period_us": 39989,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100073d09"
+          ]
+        },
+        {
+          "input": 4,
+          "rate": 5,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1536,
+          "count": 5876,
+          "line": 490,
+          "period_us": 39989,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100075c0a"
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "input": 6,
+          "rate": 6,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1152,
+          "count": 6128,
+          "line": 490,
+          "period_us": 41704,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100077d07"
+          ]
+        },
+        {
+          "input": 4,
+          "rate": 4,
+          "kind": 6,
+          "policy": 1,
+          "tv": 1152,
+          "count": 9804,
+          "line": 490,
+          "period_us": 66721,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "810007ab0e"
+          ]
+        },
+        {
+          "input": 5,
+          "rate": 5,
+          "kind": 5,
+          "policy": 0,
+          "tv": 1152,
+          "count": 2298,
+          "line": 490,
+          "period_us": 15639,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100070200"
+          ]
+        },
+        {
+          "input": 4,
+          "rate": 5,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1152,
+          "count": 5876,
+          "line": 490,
+          "period_us": 39989,
+          "status": 2,
+          "packets": [
+            "8100030000"
+          ]
+        }
+      ],
+      "transport": "8100000c2100000000000000000200c40e00000000000000",
+      "bus_error": 2,
+      "request": 6,
+      "records": [
+        21,
+        20
+      ],
+      "serial_offset": "0xe24c0",
+      "lengths_offset": "0xe36c0",
+      "fixture_lines": 3174,
+      "isp_lines": 3780,
+      "recorder": [
+        3840,
+        2560,
+        1000,
+        25000,
+        0,
+        12
+      ],
+      "command": [
+        2,
+        3780
+      ],
+      "synthetic_TG": 3780,
+      "coherent": true
+    },
+    {
+      "choice": 2,
+      "menu": {
+        "mods": [
+          "[On] N510Z Live Guides",
+          "[On] N510Z Snake",
+          "[On] N510Z LEVEL",
+          "[On] N510Z Dendy Lab",
+          "[On] N510Z Open Gate"
+        ],
+        "editing": [
+          [
+            "N510Z Open Gate 0.6",
+            "On"
+          ],
+          [
+            "Open Gate",
+            "< 3216x2160 30p >"
+          ],
+          [
+            "Apply profile",
+            ""
+          ],
+          [
+            "Reset to stock",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "selection": [
+          [
+            "N510Z Open Gate 0.6",
+            "On"
+          ],
+          [
+            "Open Gate",
+            "3216x2160 30p"
+          ],
+          [
+            "Apply profile",
+            ""
+          ],
+          [
+            "Reset to stock",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "applied": true
+      },
+      "timing": [
+        {
+          "input": 5,
+          "rate": 4,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1152,
+          "count": 4902,
+          "line": 490,
+          "period_us": 33360,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100071805"
+          ]
+        },
+        {
+          "input": 5,
+          "rate": 4,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1344,
+          "count": 4902,
+          "line": 490,
+          "period_us": 33360,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100075607"
+          ]
+        },
+        {
+          "input": 5,
+          "rate": 4,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1536,
+          "count": 4902,
+          "line": 490,
+          "period_us": 33360,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100077508"
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "input": 6,
+          "rate": 6,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1152,
+          "count": 6128,
+          "line": 490,
+          "period_us": 41704,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100077d07"
+          ]
+        },
+        {
+          "input": 4,
+          "rate": 4,
+          "kind": 6,
+          "policy": 1,
+          "tv": 1152,
+          "count": 9804,
+          "line": 490,
+          "period_us": 66721,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "810007ab0e"
+          ]
+        },
+        {
+          "input": 5,
+          "rate": 5,
+          "kind": 5,
+          "policy": 0,
+          "tv": 1152,
+          "count": 2298,
+          "line": 490,
+          "period_us": 15639,
+          "status": 0,
+          "packets": [
+            "8100030000",
+            "8100070200"
+          ]
+        },
+        {
+          "input": 5,
+          "rate": 4,
+          "kind": 6,
+          "policy": 0,
+          "tv": 1152,
+          "count": 4902,
+          "line": 490,
+          "period_us": 33360,
+          "status": 2,
+          "packets": [
+            "8100030000"
+          ]
+        }
+      ],
+      "transport": "8100000c2100000000000000000200c40e00000000000000",
+      "bus_error": 2,
+      "request": 6,
+      "records": [
+        21,
+        20
+      ],
+      "serial_offset": "0xe24c0",
+      "lengths_offset": "0xe36c0",
+      "fixture_lines": 3174,
+      "isp_lines": 3780,
+      "recorder": [
+        3216,
+        2160,
+        1001,
+        30000,
+        0,
+        15
+      ],
+      "command": [
+        2,
+        3780
+      ],
+      "synthetic_TG": 3780,
+      "coherent": true
+    }
+  ]
+}

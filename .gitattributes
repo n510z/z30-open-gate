@@ -1,0 +1,4 @@
+# Original capture and source hashes depend on exact bytes, including CRLF.
+* -text
+*.mov binary
+*.png binary

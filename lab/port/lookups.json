@@ -1,0 +1,327 @@
+{
+  "scope": "Only native ISP lookup and RAW/LV size helpers. No readout, no hardware, no recording. PRM1 initially unset.",
+  "Z50": {
+    "4": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x1136cce4",
+        "0x1136df0c"
+      ],
+      "input_rows": [
+        3174,
+        3174
+      ],
+      "output": [
+        1400,
+        794
+      ],
+      "hashes": [
+        "0626e32544f5a147b8a7c4d9aa140211d09fcacbe8ffc15687d1c92d62b6b3ff",
+        "0106f86f3f4032b0fdeca04da0035a5c9cf17b3642e5f3b50f27c2fe47f1b568"
+      ]
+    },
+    "8": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x1136d14c",
+        "0x1136e0c8"
+      ],
+      "input_rows": [
+        3174,
+        3174
+      ],
+      "output": [
+        4000,
+        2268
+      ],
+      "hashes": [
+        "611e9d6de74036dfe081d5950acbb64dfa23a7837a3f8de6561f2e2878ebc576",
+        "bf0d5e513b73c3cd6fd6bd47223f796859809cdeab0c584851d7c712d78a831e"
+      ]
+    }
+  },
+  "Z30-R2": {
+    "4": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x115a67e0",
+        "0x115a7b80"
+      ],
+      "input_rows": [
+        3174,
+        3174
+      ],
+      "output": [
+        1400,
+        794
+      ],
+      "hashes": [
+        "0626e32544f5a147b8a7c4d9aa140211d09fcacbe8ffc15687d1c92d62b6b3ff",
+        "0106f86f3f4032b0fdeca04da0035a5c9cf17b3642e5f3b50f27c2fe47f1b568"
+      ]
+    },
+    "8": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x115a6c48",
+        "0x115a7d3c"
+      ],
+      "input_rows": [
+        3174,
+        3174
+      ],
+      "output": [
+        4000,
+        2268
+      ],
+      "hashes": [
+        "611e9d6de74036dfe081d5950acbb64dfa23a7837a3f8de6561f2e2878ebc576",
+        "bf0d5e513b73c3cd6fd6bd47223f796859809cdeab0c584851d7c712d78a831e"
+      ]
+    }
+  },
+  "YA-off": {
+    "4": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x11e162fc",
+        "0x11e165ec"
+      ],
+      "input_rows": [
+        3174,
+        3174
+      ],
+      "output": [
+        1400,
+        794
+      ],
+      "hashes": [
+        "0626e32544f5a147b8a7c4d9aa140211d09fcacbe8ffc15687d1c92d62b6b3ff",
+        "0106f86f3f4032b0fdeca04da0035a5c9cf17b3642e5f3b50f27c2fe47f1b568"
+      ]
+    },
+    "8": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x11e16474",
+        "0x11e16680"
+      ],
+      "input_rows": [
+        3174,
+        3174
+      ],
+      "output": [
+        4000,
+        2268
+      ],
+      "hashes": [
+        "611e9d6de74036dfe081d5950acbb64dfa23a7837a3f8de6561f2e2878ebc576",
+        "bf0d5e513b73c3cd6fd6bd47223f796859809cdeab0c584851d7c712d78a831e"
+      ]
+    }
+  },
+  "YA-OGT1": {
+    "4": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x1136cce4",
+        "0x1136df0c"
+      ],
+      "input_rows": [
+        3780,
+        3780
+      ],
+      "output": [
+        1400,
+        794
+      ],
+      "hashes": [
+        "6e228a91f987ffa71217fa559647a23c3a4899e172c0b17d04aed9811976fd16",
+        "08e85c07e92fbb27d155a46b2322024321ba22126988407980633fdbbdc720b5"
+      ]
+    },
+    "8": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x1136d14c",
+        "0x1136e0c8"
+      ],
+      "input_rows": [
+        3780,
+        3780
+      ],
+      "output": [
+        4000,
+        2268
+      ],
+      "hashes": [
+        "9b24c0390efe0e13781ce670ea9cf9604772d9d1355991bb8aacf3c640f529d0",
+        "351c20863a26309e684dfaa9089d156d518148622adc076770c66e6b87e69006"
+      ]
+    }
+  },
+  "Z30-OGT1-tables": {
+    "4": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x115a67e0",
+        "0x115a7b80"
+      ],
+      "input_rows": [
+        3780,
+        3780
+      ],
+      "output": [
+        1400,
+        794
+      ],
+      "hashes": [
+        "6e228a91f987ffa71217fa559647a23c3a4899e172c0b17d04aed9811976fd16",
+        "08e85c07e92fbb27d155a46b2322024321ba22126988407980633fdbbdc720b5"
+      ]
+    },
+    "8": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x115a6c48",
+        "0x115a7d3c"
+      ],
+      "input_rows": [
+        3780,
+        3780
+      ],
+      "output": [
+        4000,
+        2268
+      ],
+      "hashes": [
+        "9b24c0390efe0e13781ce670ea9cf9604772d9d1355991bb8aacf3c640f529d0",
+        "351c20863a26309e684dfaa9089d156d518148622adc076770c66e6b87e69006"
+      ]
+    }
+  },
+  "Z30-off-again": {
+    "4": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x115a67e0",
+        "0x115a7b80"
+      ],
+      "input_rows": [
+        3174,
+        3174
+      ],
+      "output": [
+        1400,
+        794
+      ],
+      "hashes": [
+        "0626e32544f5a147b8a7c4d9aa140211d09fcacbe8ffc15687d1c92d62b6b3ff",
+        "0106f86f3f4032b0fdeca04da0035a5c9cf17b3642e5f3b50f27c2fe47f1b568"
+      ]
+    },
+    "8": {
+      "raw": [
+        5600,
+        3174
+      ],
+      "lv": [
+        1400,
+        794
+      ],
+      "addr": [
+        "0x115a6c48",
+        "0x115a7d3c"
+      ],
+      "input_rows": [
+        3174,
+        3174
+      ],
+      "output": [
+        4000,
+        2268
+      ],
+      "hashes": [
+        "611e9d6de74036dfe081d5950acbb64dfa23a7837a3f8de6561f2e2878ebc576",
+        "bf0d5e513b73c3cd6fd6bd47223f796859809cdeab0c584851d7c712d78a831e"
+      ]
+    }
+  }
+}

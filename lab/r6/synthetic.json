@@ -1,0 +1,36 @@
+{
+  "module": "86f0babd7035b279212f14d53122530353de05f099a12aa1a1935630c2679c1c",
+  "scope": "Native ARM configuration and events, simulated requests, host YUV bars and libx264, synthetic clock, no hardware.",
+  "clips": [
+    {
+      "size": [
+        3840,
+        2560
+      ],
+      "rate": "25",
+      "decoded": 45,
+      "audio_tracks": 0,
+      "scope": "Decode, geometry and presentation times only. No camera, AF or sensor inference.",
+      "file": "SYNTHETIC-ARM-3840x2560.mov",
+      "frame_order": true,
+      "wrap": 40,
+      "slot": 15418368,
+      "sha256": "8b93012a4fd4671f0c295a2bbfa7959f03fb1004286c1719a9391b70a32593fd"
+    },
+    {
+      "size": [
+        3216,
+        2160
+      ],
+      "rate": "30000/1001",
+      "decoded": 45,
+      "audio_tracks": 0,
+      "scope": "Decode, geometry and presentation times only. No camera, AF or sensor inference.",
+      "file": "SYNTHETIC-ARM-3216x2160.mov",
+      "frame_order": true,
+      "wrap": 40,
+      "slot": 13028352,
+      "sha256": "af6637ca9d1ec23851ef8fd4affa6a99a0fddf8cc2a9f3127a7c3399f9b34661"
+    }
+  ]
+}

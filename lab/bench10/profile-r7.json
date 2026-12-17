@@ -1,0 +1,209 @@
+{
+  "module": "66f2830f0541af1522e4c3fce1f69f0b6002f5e33fcbad794b6f5f640058fe88",
+  "runs": [
+    {
+      "input": 4,
+      "rate": 4,
+      "branch": 0,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        308,
+        3174
+      ],
+      "period_us": 33360,
+      "lines_per_period": 4902,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          4
+        ],
+        [
+          "rate",
+          4
+        ],
+        [
+          "command",
+          7
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15
+    },
+    {
+      "input": 4,
+      "rate": 4,
+      "branch": 1,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        308,
+        3174
+      ],
+      "period_us": 33360,
+      "lines_per_period": 4902,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          4
+        ],
+        [
+          "rate",
+          4
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15
+    },
+    {
+      "input": 5,
+      "rate": 5,
+      "branch": 0,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        308,
+        3174
+      ],
+      "period_us": 39989,
+      "lines_per_period": 5876,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          5
+        ],
+        [
+          "rate",
+          5
+        ],
+        [
+          "command",
+          7
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15
+    },
+    {
+      "input": 5,
+      "rate": 5,
+      "branch": 1,
+      "rows": [
+        20,
+        21
+      ],
+      "window": [
+        308,
+        3174
+      ],
+      "period_us": 39989,
+      "lines_per_period": 5876,
+      "line_parameter": 490,
+      "status": 0,
+      "events": [
+        [
+          "rate",
+          5
+        ],
+        [
+          "rate",
+          5
+        ],
+        [
+          "command",
+          4
+        ],
+        [
+          "command",
+          5
+        ],
+        [
+          "command",
+          6
+        ],
+        [
+          "row",
+          20
+        ],
+        [
+          "row",
+          21
+        ]
+      ],
+      "transfers": 15
+    }
+  ],
+  "negative": [],
+  "retry": [],
+  "sweeps": [],
+  "scope": "Virtual fixture. Counts do not prove physical readout."
+}

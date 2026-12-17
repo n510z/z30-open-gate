@@ -1,0 +1,28 @@
+{
+  "scope": "ARM lab only, virtual sensor, PC H.264, no physical camera test",
+  "module": "66f2830f0541af1522e4c3fce1f69f0b6002f5e33fcbad794b6f5f640058fe88",
+  "frames": 498,
+  "seeks": 38,
+  "faults": 4,
+  "files": {
+    "r7/verified.json": "61a7d5fab5031a0707ad54fbf76bbea9bb5441baef00192e6e923adaaaa949fc",
+    "check-bench8.ps1": "44b7e1b56044934e56e157099ea93ee97267bebe8e4e65447abed8d3f218cfe3",
+    "bench8/audit.py": "4c1cd73219ac36faf019154f0c631c2469ede2969d230d14cfbe859c7c588cb7",
+    "bench8/check_mov.py": "be3dcb9f191fde4724dd56ada7895a9d4ad95078c0fe0aa298be424829b561d6",
+    "bench8/control.py": "56aacae0973f3dad5cf54c58505692221edd565de758fc9a1c08f01dffa7363a",
+    "bench8/fault.py": "b3b247b1d5006a2535d20ec3030315e0f70ce904ce482be02730e69c7c20530a",
+    "bench8/mux.py": "97fcc920a3c7c023b75e9dfcfab206dbe1ed53898f979d7d4fcf25d2dbf5cc65",
+    "bench8/session.py": "b0f9fdb03f7f12d9ed8c1433e8d1b86ec57880692484d45020da93837dd3c161",
+    "bench8/worker.py": "e2ac8b3e29c8a13345f561d907ab595d3816e052079a9fa7ef2bcd70766fdec7",
+    "bench8/mux.json": "aaaa2317f27d6b74f42135a94397347b348c2fe2f0d989051914d6bc965156d9",
+    "bench8/checks.json": "43eb5c3fb2ceede9556f37ad7b14536acf23a53489e65480fc2ce0000340bf49",
+    "bench8/fault-missing_aud-1.json": "ff9bb117b34a3a2cb8b62ef9b46743d87e36f09ed425143926dec4b39482ff1a",
+    "bench8/fault-unequal_pitch-1.json": "b843fbf2daffd21282ecef9f7b72e847cd8b8ad20b5bbb9ec3d07d17fe9c2bec",
+    "bench8/fault-missing_aud-2.json": "d32691a69e691cf112840b2bf902923622f337872b642583a0d1d283145b6bc2",
+    "bench8/fault-unequal_pitch-2.json": "b245856c2a6c8aaa756de0aff0c25ab65a624f44b2267427c28feb4d5379cd11",
+    "bench8/SYNTHETIC-Z30-MOVFS-3840x2560-60.mov": "d6f119e5027de223ef7719c244194caaa30f98a68ade192b21f9259f8ced265b",
+    "bench8/SYNTHETIC-Z30-MOVFS-3216x2160-60.mov": "c580c13a33702130706324217514ee129259d0ca3e848bbee0faa52331a5b71c",
+    "bench8/SYNTHETIC-Z30-MOVFS-3840x2560-189.mov": "f26f635e9a885efafe310c0d695829ee7234aa1f0c393ad27327f60a9c5d70ca",
+    "bench8/SYNTHETIC-Z30-MOVFS-3216x2160-189.mov": "e336b27090c77f04ded5829615dfca4b722ec5ac4b39a90e0fc6d8a80551d50e"
+  }
+}

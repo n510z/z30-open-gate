@@ -1,0 +1,240 @@
+[
+  {
+    "title": "SUNSET",
+    "slot": 1,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT01.YF4",
+    "sha": "68f4dedb0a4f5a3bbcf37db5e65e1f25ce75db3d0e57b188fd3ce6755a5b384f"
+  },
+  {
+    "title": "SUNSET",
+    "slot": 1,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT01.YF4",
+    "sha": "9bf27dc487c903d1d3e2a327377100e600a8098f7de322b9518b93b530bdd6ff"
+  },
+  {
+    "title": "ARCTIC",
+    "slot": 2,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT02.YF4",
+    "sha": "8b819ce051a88c458c7b3d4fe2ac4674da0a13444b6d268884bdde761fb8f072"
+  },
+  {
+    "title": "ARCTIC",
+    "slot": 2,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT02.YF4",
+    "sha": "56254f2c75ca41a9734488d1d3ae17b0f9e6ad9f9f4938a713007c2a6dbc556f"
+  },
+  {
+    "title": "FLAT 10 SDR",
+    "slot": 3,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT03.YF4",
+    "sha": "85696b260cdd3bf3f320aa1f28bd6ca3961b95969f191ad318bd5419fd1d8d02"
+  },
+  {
+    "title": "FLAT 10 SDR",
+    "slot": 3,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT03.YF4",
+    "sha": "f857a199312f49aa164ec0079322edb329168362ca38e99c50c7c73e9ff5675d"
+  },
+  {
+    "title": "FLAT 12 SDR",
+    "slot": 4,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT04.YF4",
+    "sha": "2cf8511fe6fdfd40884a8cce4528f0cc3cb6f904b8f449fac9b0ff7beab6541e"
+  },
+  {
+    "title": "FLAT 12 SDR",
+    "slot": 4,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT04.YF4",
+    "sha": "c43f420095404ba1c0b808a6663857a6ad0994c46d08fbaa7c7f027c9e19b16b"
+  },
+  {
+    "title": "CINE SDR",
+    "slot": 5,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT05.YF4",
+    "sha": "d1f53abf3580c7e4ea467f45485b5d96e65a253015c48f62a9a8242ac4bc70f8"
+  },
+  {
+    "title": "CINE SDR",
+    "slot": 5,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT05.YF4",
+    "sha": "e86290f599b4e6b5c61b670f898500368c6ab065b26aa7e8ba997cac467279a8"
+  },
+  {
+    "title": "WARM SDR",
+    "slot": 6,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT06.YF4",
+    "sha": "62c90bf46994b22955f39a5a2e77f99b2395b4f112a4436ca493d6d726ab339a"
+  },
+  {
+    "title": "WARM SDR",
+    "slot": 6,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT06.YF4",
+    "sha": "2a6ab736ba5e630e66d768ea85aa399176962b4ad38b364db16845799a1a56a9"
+  },
+  {
+    "title": "INFRARED VIBES",
+    "slot": 7,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT07.YF4",
+    "sha": "adb9a883d36d03e4ced23e23952d876832fcee1882ed014e4d10af1a88a21da6"
+  },
+  {
+    "title": "INFRARED VIBES",
+    "slot": 7,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT07.YF4",
+    "sha": "9eef90fef6dbe9f4858788e0b8ac75e93e57d153aaf33378da971cde78969b5f"
+  },
+  {
+    "title": "NORDIC PORTRAIT",
+    "slot": 8,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT08.YF4",
+    "sha": "440a8c2c4840df3c45c8a817761677d6412edc6e4b9fc7d255ef6855ca0b71dd"
+  },
+  {
+    "title": "NORDIC PORTRAIT",
+    "slot": 8,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT08.YF4",
+    "sha": "5c26ee307f84591368c5fbc480c2abdc1b52f623732a17f7d01f545f92930751"
+  },
+  {
+    "title": "AMBER DUSK",
+    "slot": 9,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT09.YF4",
+    "sha": "9f470a3101301abae2c5f891b6c671e13525a2970f40480006222de8d9ae4dd6"
+  },
+  {
+    "title": "AMBER DUSK",
+    "slot": 9,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT09.YF4",
+    "sha": "eb3db7a7b74188e4cfede40b524d31051529fee535099a30b30ddb23fac11ceb"
+  },
+  {
+    "title": "SILVER MONO",
+    "slot": 10,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT10.YF4",
+    "sha": "742445ba5667ca8d2c7f347c97f6c8728a2e7113082c9c46bd0342502aacdbcb"
+  },
+  {
+    "title": "SILVER MONO",
+    "slot": 10,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT10.YF4",
+    "sha": "1789b9554a45a2bd64cedf7a7e6480a11cf0792655bce6495df4dd146c2dc5e8"
+  },
+  {
+    "title": "SEA GLASS",
+    "slot": 11,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT11.YF4",
+    "sha": "0036f96b4dc59d2251bdff3e3530c92cac515e78173507f24f9204cd812e6756"
+  },
+  {
+    "title": "SEA GLASS",
+    "slot": 11,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT11.YF4",
+    "sha": "c76a070b9c38d1d91c76744382ec998de62cb559835aa0ce8c13b64531ce215b"
+  },
+  {
+    "title": "AEROCHROME",
+    "slot": 12,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT12.YF4",
+    "sha": "f6272bda22beff4d61c3cbd6f46b355fc17c75dd64118a3fba7fa8ff8b666f40"
+  },
+  {
+    "title": "AEROCHROME",
+    "slot": 12,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT12.YF4",
+    "sha": "bee71495b43464ac8e28a095211536bb7949818b58f8c423634128092805410d"
+  },
+  {
+    "title": "LOMO PURPLE",
+    "slot": 13,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT13.YF4",
+    "sha": "12320a66ddbffd5a1a0cf0b0a77e23370c65865c90640d1713e231b872920f77"
+  },
+  {
+    "title": "LOMO PURPLE",
+    "slot": 13,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT13.YF4",
+    "sha": "fef87b05907183d8367ebc2eecd8707df49516e17a24aa6ae8a3d68e7dce77b3"
+  },
+  {
+    "title": "CINESTILL 800T",
+    "slot": 14,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT14.YF4",
+    "sha": "982a055c5fd4022bac80ac55aca1da4d174020b338db11e127c7d6148287d88f"
+  },
+  {
+    "title": "CINESTILL 800T",
+    "slot": 14,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT14.YF4",
+    "sha": "fe0cafbfc7ce92e108de9293f1f81be7cb6a7bde3195d8bd73222b014720e4bd"
+  },
+  {
+    "title": "PORTRA 400",
+    "slot": 15,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT15.YF4",
+    "sha": "363183145fe5bce669c4bb1792656b0db7002aa932ba3dd4028ff5ad4b28bcea"
+  },
+  {
+    "title": "PORTRA 400",
+    "slot": 15,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT15.YF4",
+    "sha": "a1976dc10465cfa2a5b3163cba91c962136fc1a238f6f0a50a3f4daa0f0c44d5"
+  },
+  {
+    "title": "KODAK 2383",
+    "slot": 16,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT16.YF4",
+    "sha": "dfee204e86c9ed63972d5c82960f8526b400b54fa8a43b8168709d6721a78331"
+  },
+  {
+    "title": "KODAK 2383",
+    "slot": 16,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT16.YF4",
+    "sha": "2ad256fa3cf5e9386a3aca9be47788af35a267bac56db8b4303587ccc7c125c5"
+  },
+  {
+    "title": "ALEXA 709",
+    "slot": 16,
+    "format": "NV16",
+    "file": "A:\\Z30\\LUT\\LUT16.YF4",
+    "sha": "b418038b2166fd3cfecf69dfb78d77144e7157fc12198e3a3c7c4eca95f43b7c"
+  },
+  {
+    "title": "ALEXA 709",
+    "slot": 16,
+    "format": "NV12",
+    "file": "A:\\Z30\\LUT\\LUT16.YF4",
+    "sha": "dfc1f0cf769f8780ed7a06fa9e95ed7d62209ed2c14d26b326424081297a5b0d"
+  }
+]

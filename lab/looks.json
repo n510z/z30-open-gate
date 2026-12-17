@@ -1,0 +1,172 @@
+[
+  {
+    "number": 1,
+    "slot": 1,
+    "title": "SUNSET",
+    "path": "preview\\Z30\\LUT\\LUT01.YF4",
+    "sha256": "df14758da8d72f9538d4ed8056c9b2685c2aabf00c4b8d29dfdaa897577179a3",
+    "rgb65_sha256": "4f2c137dd3fba12b32a4ec5870fec94788f83c17a2a2d373ccc0910cd03f3b68",
+    "clamped_hs": 0,
+    "input_sha256": "f078c900d26633fc88042274d39176cf13ae385ddeae35f32c5d6bd1859152db"
+  },
+  {
+    "number": 2,
+    "slot": 2,
+    "title": "ARCTIC",
+    "path": "preview\\Z30\\LUT\\LUT02.YF4",
+    "sha256": "c5cadeab35c8da49aa645c4f0e38bfa14307ef652bc48837c7f40662d0664a00",
+    "rgb65_sha256": "4926d9a167ed3794dbef74e51a81d505b03db449be4fa8fb0a50b8759667e608",
+    "clamped_hs": 0,
+    "input_sha256": "bde73f7fcc9839f5d36b8af53a4f84354baaec60190ad9948241ecdd4a219969"
+  },
+  {
+    "number": 3,
+    "slot": 3,
+    "title": "FLAT 10 SDR",
+    "path": "preview\\Z30\\LUT\\LUT03.YF4",
+    "sha256": "1e69ceb7052940e735fb080976a47e2629e933988c0bb347125a39e9a0065d6c",
+    "rgb65_sha256": "a15568ba14d861a64652c27d446d89063ef7298e59877d3b1d95b4fa782bb7e2",
+    "clamped_hs": 0,
+    "input_sha256": "916f187f9ee28149dff2a250c9215115cf2f0142bb58d229b4d8b3973546b9e3"
+  },
+  {
+    "number": 4,
+    "slot": 4,
+    "title": "FLAT 12 SDR",
+    "path": "preview\\Z30\\LUT\\LUT04.YF4",
+    "sha256": "c30063ddb470f84ff9e182621379332d016a27e3a5fdfc68fe44e8e9e10403de",
+    "rgb65_sha256": "bde9517d0dff21aea0adbbde0082c82f441b4e2685f7c70a387d6747eec03fee",
+    "clamped_hs": 0,
+    "input_sha256": "d4ca5534fd96649df672dc96a12c29aa7e6cf79d052820c7bae22676fee1859e"
+  },
+  {
+    "number": 5,
+    "slot": 5,
+    "title": "CINE SDR",
+    "path": "preview\\Z30\\LUT\\LUT05.YF4",
+    "sha256": "123fd034ff8ec112cce3421ad40fa325db1b85b6b026b34a0dda5a570e9f7b10",
+    "rgb65_sha256": "e6e731b1faa0a405f5a2064eb3a6c7d840cb5178dd9ba3b8f3f71d23d223570f",
+    "clamped_hs": 0,
+    "input_sha256": "305d34abdac4f195a688a04cfb255af2cf2f1886a7183b6c3db6c0284494ff53"
+  },
+  {
+    "number": 6,
+    "slot": 6,
+    "title": "WARM SDR",
+    "path": "preview\\Z30\\LUT\\LUT06.YF4",
+    "sha256": "a423ec5b366c50cece494347c664f46878ceceea2451f860e144d2a4ba4955b6",
+    "rgb65_sha256": "29a668f4bd3259e57946af6e972ca7ff33af7a0af8b42a823ecb09f85cc84dc7",
+    "clamped_hs": 0,
+    "input_sha256": "f54ba6caa4baf4562f5dc0c526918a2a488d395ecfb1443724f913452ff29ea5"
+  },
+  {
+    "number": 7,
+    "slot": 7,
+    "title": "INFRARED VIBES",
+    "path": "preview\\Z30\\LUT\\LUT07.YF4",
+    "sha256": "7c5ff6bc305b4a354a1c2630dcb95dc5ae8bf131efc501ba7b80f38adee7697c",
+    "rgb65_sha256": "4e449ee13e00f351bfe603c6062d02721687fd509e8bae5c538191ad4ba0d1f5",
+    "clamped_hs": 9,
+    "input_sha256": "3dae09a7adb654e20d2afacf2b6e89438b2697d3dabaff5ab38a40bc689df43b"
+  },
+  {
+    "number": 8,
+    "slot": 8,
+    "title": "NORDIC PORTRAIT",
+    "path": "preview\\Z30\\LUT\\LUT08.YF4",
+    "sha256": "59fb71ce8eaa17e1624d051eafc50ec91b72b780134a998bb9f3b72a2e7fc40e",
+    "rgb65_sha256": "2aae688344b9085cd470392b6dde288093b37cddb7034b051739dd4d5674d7e2",
+    "clamped_hs": 0,
+    "input_sha256": "5960ebca70708d017d9cce105d17ac5270c88362bf93221f6d9a2bec97d21a09"
+  },
+  {
+    "number": 9,
+    "slot": 9,
+    "title": "AMBER DUSK",
+    "path": "preview\\Z30\\LUT\\LUT09.YF4",
+    "sha256": "1543b7421bde3dd5a5fcb8fa3eb8ef4742a990fe9a4bdb8cc318b1d3bc229f40",
+    "rgb65_sha256": "d9fd73866bca883873dc2e9725f5c39f1590fe5cf84e548a1da1825d51612c03",
+    "clamped_hs": 0,
+    "input_sha256": "8e759f9fd956d9d117d2bdca43e57cbd1d5fa8752cbe6e1c2408d615136c0835"
+  },
+  {
+    "number": 10,
+    "slot": 10,
+    "title": "SILVER MONO",
+    "path": "preview\\Z30\\LUT\\LUT10.YF4",
+    "sha256": "e227c16ddf43b40dbee17c4bea29c05a676c3f7829e8bc04b2a7632e5d64421b",
+    "rgb65_sha256": "ec57362bdee7e088b9107455cad8b9134f667c3f37ec52505d65273c4bc5908d",
+    "clamped_hs": 32,
+    "input_sha256": "3ca14eecfced4e5057d8a1e4ef12d87451f09a9605345629c0ab52d0ca8da377"
+  },
+  {
+    "number": 11,
+    "slot": 11,
+    "title": "SEA GLASS",
+    "path": "preview\\Z30\\LUT\\LUT11.YF4",
+    "sha256": "1c87b8fa23485c0f8caa79f73bfc0f634bd331508e0043e75cc7f9c89d4e6027",
+    "rgb65_sha256": "91cbf21fc6c75e01b291e76eba2938e80d5223eaa453707ac36d46dfe8e16136",
+    "clamped_hs": 0,
+    "input_sha256": "de846e605ac52556cbfa609d5b648b6e7a8c89fc57c1eddd141b6f1dd40f3d12"
+  },
+  {
+    "number": 12,
+    "slot": 12,
+    "title": "AEROCHROME",
+    "path": "preview\\Z30\\LUT\\LUT12.YF4",
+    "sha256": "15f595445fc095c1c86ae118e06380ada372cdbe80ec04ebd2576eee5ff8c603",
+    "rgb65_sha256": "8123ff59279622353b6e9a01c6009db2719ed1ed66280baddb4ad5a520a147d1",
+    "clamped_hs": 10,
+    "input_sha256": "2982979e3f7121c46bc6ef6ef27e92744da76bfddd57e862653ea8b0d5d85dc7"
+  },
+  {
+    "number": 13,
+    "slot": 13,
+    "title": "LOMO PURPLE",
+    "path": "preview\\Z30\\LUT\\LUT13.YF4",
+    "sha256": "bfb08cb590ea8b993e6ce27b427099a7b6b69d7d4d119b7840a0600037f1d3f5",
+    "rgb65_sha256": "45f282770bf0d041a4a3b28aeb4c50a71c3c4d85e41c848b2e8fddb4e009e920",
+    "clamped_hs": 12,
+    "input_sha256": "296981df6e9134c65e3dcb39ac182a452be243d828401cc18ff5e6fe3444e098"
+  },
+  {
+    "number": 14,
+    "slot": 14,
+    "title": "CINESTILL 800T",
+    "path": "preview\\Z30\\LUT\\LUT14.YF4",
+    "sha256": "4c7d84559d465390166fcd1db7bdb47154d78a9d5e99fd2e647407e7e228f405",
+    "rgb65_sha256": "b46d852846d117272a6cfcf5475b3398031eec7b849e87ccd596e30b1c508d4f",
+    "clamped_hs": 0,
+    "input_sha256": "2f1f9cfa540cf62821cc0feeb2b13f8b2ffc05e4175a8929d638aa83fef3f809"
+  },
+  {
+    "number": 15,
+    "slot": 15,
+    "title": "PORTRA 400",
+    "path": "preview\\Z30\\LUT\\LUT15.YF4",
+    "sha256": "e1e8063bfede7528e96380bc02a22218d9ae8632503f05a0f61d201e30af4e21",
+    "rgb65_sha256": "103be5c6c55c2733ba33053e6b0568c469db5c6c190388302722b84cca75a1d4",
+    "clamped_hs": 0,
+    "input_sha256": "e53a06a3caa37a80eb624faacf52056ae96623bbcb4b751b04d51e7437a97fb9"
+  },
+  {
+    "number": 16,
+    "slot": 16,
+    "title": "KODAK 2383",
+    "path": "preview\\Z30\\LUT\\LUT16.YF4",
+    "sha256": "1a12217e69d48ff8b0df4ae2815e2677d41303187292c821be360994b1ec5328",
+    "rgb65_sha256": "94b091097240ed2ec99b247b9335d82d610535db1562aef55bc498760a0c4ee3",
+    "clamped_hs": 0,
+    "input_sha256": "bda35bb480d7203e7035776181b08891c7a74b5f82e9298f010e7018945efe6d"
+  },
+  {
+    "number": 17,
+    "slot": 16,
+    "title": "ALEXA 709",
+    "path": "preview\\alternate\\replace-slot-16\\LUT16.YF4",
+    "sha256": "04ed76cafe51b541dc59204c5aa28583951a5b5078240cb3540d6ee8505a48d1",
+    "rgb65_sha256": "4190edd54e05547b782a80b2d3394d63478463c0fe3dabeb80b8cbc3ab712ec3",
+    "clamped_hs": 0,
+    "input_sha256": "66abdce8eeb6464d23988659a1154145c43d8cbcf660d1ef167712eed3a422b9"
+  }
+]

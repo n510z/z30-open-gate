@@ -1,0 +1,1009 @@
+{
+ "build": {
+  "core": "46156f93ddc661ac4445c6c48b3d63842225dcc86d567898c7d44cbbdf39a405",
+  "rom": "7413ca700b9839d62981030b95fe9e0c29d3cefa6116663b7880c25e1e1da7dd",
+  "module": "86f0babd7035b279212f14d53122530353de05f099a12aa1a1935630c2679c1c",
+  "sites": [
+   {
+    "site": "0x102ad806",
+    "length": 10
+   },
+   {
+    "site": "0x102a1270",
+    "length": 8
+   },
+   {
+    "site": "0x10117c30",
+    "length": 8
+   },
+   {
+    "site": "0x1019d868",
+    "length": 8
+   },
+   {
+    "site": "0x102ca324",
+    "length": 8
+   },
+   {
+    "site": "0x102caaf4",
+    "length": 8
+   },
+   {
+    "site": "0x100cc7bc",
+    "length": 8
+   },
+   {
+    "site": "0x100cc3a2",
+    "length": 10
+   },
+   {
+    "site": "0x102b23a0",
+    "length": 8
+   },
+   {
+    "site": "0x101433cc",
+    "length": 8
+   },
+   {
+    "site": "0x10142c40",
+    "length": 8
+   },
+   {
+    "site": "0x10146b3a",
+    "length": 10
+   },
+   {
+    "site": "0x10146a06",
+    "length": 10
+   },
+   {
+    "site": "0x101469d0",
+    "length": 8
+   },
+   {
+    "site": "0x10145b84",
+    "length": 8
+   },
+   {
+    "site": "0x102ce01c",
+    "length": 8
+   },
+   {
+    "site": "0x102ac590",
+    "length": 8
+   },
+   {
+    "site": "0x10143f40",
+    "length": 8
+   },
+   {
+    "site": "0x101455a0",
+    "length": 8
+   },
+   {
+    "site": "0x10143e24",
+    "length": 8
+   },
+   {
+    "site": "0x10145238",
+    "length": 8
+   },
+   {
+    "site": "0x10146100",
+    "length": 8
+   },
+   {
+    "site": "0x101469ae",
+    "length": 10
+   },
+   {
+    "site": "0x102dfbfe",
+    "length": 10
+   },
+   {
+    "site": "0x1020bffc",
+    "length": 8
+   },
+   {
+    "site": "0x10146916",
+    "length": 10
+   },
+   {
+    "site": "0x100c11ba",
+    "length": 10
+   },
+   {
+    "site": "0x101208b0",
+    "length": 8
+   },
+   {
+    "site": "0x100f667c",
+    "length": 8
+   },
+   {
+    "site": "0x100f6650",
+    "length": 8
+   },
+   {
+    "site": "0x1013ffe8",
+    "length": 8
+   },
+   {
+    "site": "0x1013da14",
+    "length": 8
+   },
+   {
+    "site": "0x1013b096",
+    "length": 10
+   }
+  ],
+  "scope": "Unicorn evaluation only. No flashable firmware created."
+ },
+ "cases": [
+  {
+   "original_code": 2,
+   "choice": 1,
+   "recorder_first": 0,
+   "quality": 0,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2560,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 2,
+   "choice": 1,
+   "recorder_first": 0,
+   "quality": 1,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2560,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 1,
+   "recorder_first": 0,
+   "quality": 0,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2560,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 1,
+   "recorder_first": 0,
+   "quality": 1,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2560,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 1,
+   "recorder_first": 0,
+   "quality": 0,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 1,
+   "recorder_first": 0,
+   "quality": 1,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 2,
+   "choice": 2,
+   "recorder_first": 0,
+   "quality": 0,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3216,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 2,
+   "choice": 2,
+   "recorder_first": 0,
+   "quality": 1,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3216,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 2,
+   "recorder_first": 0,
+   "quality": 0,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3216,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 2,
+   "recorder_first": 0,
+   "quality": 1,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3216,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 2,
+   "recorder_first": 0,
+   "quality": 0,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 2,
+   "recorder_first": 0,
+   "quality": 1,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 2,
+   "choice": 0,
+   "recorder_first": 0,
+   "quality": 0,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 2,
+   "choice": 0,
+   "recorder_first": 0,
+   "quality": 1,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 0,
+   "recorder_first": 0,
+   "quality": 0,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 0,
+   "recorder_first": 0,
+   "quality": 1,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 0,
+   "recorder_first": 0,
+   "quality": 0,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 0,
+   "recorder_first": 0,
+   "quality": 1,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 2,
+   "choice": 1,
+   "recorder_first": 1,
+   "quality": 0,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2560,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 2,
+   "choice": 1,
+   "recorder_first": 1,
+   "quality": 1,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2560,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 1,
+   "recorder_first": 1,
+   "quality": 0,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2560,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 1,
+   "recorder_first": 1,
+   "quality": 1,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2560,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 1,
+   "recorder_first": 1,
+   "quality": 0,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 1,
+   "recorder_first": 1,
+   "quality": 1,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 2,
+   "choice": 2,
+   "recorder_first": 1,
+   "quality": 0,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3216,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 2,
+   "choice": 2,
+   "recorder_first": 1,
+   "quality": 1,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3216,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 2,
+   "recorder_first": 1,
+   "quality": 0,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3216,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 2,
+   "recorder_first": 1,
+   "quality": 1,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3216,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 2,
+   "recorder_first": 1,
+   "quality": 0,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 2,
+   "recorder_first": 1,
+   "quality": 1,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 2,
+   "choice": 0,
+   "recorder_first": 1,
+   "quality": 0,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 2,
+   "choice": 0,
+   "recorder_first": 1,
+   "quality": 1,
+   "encoder": [
+    0,
+    2,
+    1,
+    15,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    30000,
+    0,
+    15
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 0,
+   "recorder_first": 1,
+   "quality": 0,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 3,
+   "choice": 0,
+   "recorder_first": 1,
+   "quality": 1,
+   "encoder": [
+    0,
+    3,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1000,
+    25000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 0,
+   "recorder_first": 1,
+   "quality": 0,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    144000000,
+    120000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  },
+  {
+   "original_code": 4,
+   "choice": 0,
+   "recorder_first": 1,
+   "quality": 1,
+   "encoder": [
+    0,
+    4,
+    1,
+    12,
+    72000000,
+    60000000,
+    0
+   ],
+   "record": [
+    3840,
+    2160,
+    1001,
+    24000,
+    0,
+    12
+   ],
+   "restored": true
+  }
+ ],
+ "scope": "Native controller, both task handlers, user stop and finalisation. OS, queue responses, I/O and hardware simulated."
+}
