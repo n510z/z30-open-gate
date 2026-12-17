@@ -48,7 +48,7 @@ Each run creates a folder under `.local/reports/`. In Finder, press **⌘⇧.** 
 | Open Gate 3840×2560 25p | 48 frames per run | [Synthetic MOV](lab/bench30/boot-1/SYNTHETIC-Z30-MOVFS-3840x2560-48.mov) |
 | Open Gate 3216×2160 30p | 60 frames per run at 30000/1001 | [Synthetic MOV](lab/bench30/boot-2/SYNTHETIC-Z30-MOVFS-3216x2160-60.mov) |
 
-**Stock in R23 differs from factory firmware.** With the virtual drive table and lab memory layout, [ring()](lab/r23/og.c#L756-L760) reduces the buffer count from 60 to 40 even with Open Gate off. Without the virtual drive it stays at 60. Both cases keep 3840×2160. Reset to stock leaves the module loaded. Ordinary modes could also be affected.
+**Stock in R23 differs from factory firmware.** With the virtual drive table and lab memory layout, [ring()](lab/r23/og.c#L757-L761) reduces the buffer count from 60 to 40 even with Open Gate off. Without the virtual drive it stays at 60. Both cases keep 3840×2160. Reset to stock leaves the module loaded. Ordinary modes could also be affected.
 
 The [builder](lab/r23/build.py) compares four image processing blocks between Z30 C1.20 and Z50 YA and reuses YA tables for preview and 30p. The [sensor model](lab/bench30/s112.py) assumes some geometry values. A virtual register alternates a two-line entry with active heights of 3174, 3780 and 3174. The PC generates frames and encodes H.264. Real sensor readout, timing, banding, autofocus, ISP, SD recording and restart still require hardware testing.
 

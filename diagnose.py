@@ -8,6 +8,9 @@ import subprocess
 import sys
 import tempfile
 
+# Preserve bilingual output in redirected Windows terminals as well as the report files.
+if hasattr(sys.stdout,"reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8",errors="replace")
 if sys.flags.optimize:
     raise SystemExit("Run without -O")
 parser = argparse.ArgumentParser(description=__doc__)
