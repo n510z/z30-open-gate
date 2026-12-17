@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Results and tests](README.md) · [Русский](NEXT.ru.md)
 
+For the Z30 start with [OG CHECK 1.1 and report interpretation](../og-check/README.md). The WL.CFG report contains no WLC1 tables.
+
 These are proposals. No Z5 or Z6 results are claimed. Start with stock modes. The first two checks need only a tripod and ordinary captures.
 
 | Priority | Experiment | Interpretation |

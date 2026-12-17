@@ -1,12 +1,15 @@
-# Nikon Z30 C1.20 · Open Gate R23
+# Nikon Z30 C1.20 · Open Gate R23 · OG CHECK 1.1
 
-**Experimental PC project. Untested on a physical Nikon Z30. Do not install on a camera or copy to an SD card.** Build tests, inspect the source and replay captured lab data. No firmware update is distributed.
+**Two separate Z30 projects.** [Wonder Lantern reports testing on a physical camera](https://github.com/WonderLantern/wonder-lantern-z30/blob/v0.8.2/docs/card-loader.md#L9-L17). Our TEST 3 uses Wonder Lantern Loader 2.5 with a custom set of apps. This combination passed 17 ARM emulator scenarios. We have no physical Z30 result for this combination yet.
+
+- **[TEST 3 and OG CHECK 1.1](og-check/README.md)** explains Drive, Bank 3 and Buffers, how to read a report and what to check next. [Build and all 17 tests](og-check/BUILD.md). For a quick check without a camera or Nikon files run `py -3.12 og-check/verify.py` on Windows or `python3.12 og-check/verify.py` on macOS.
+- **[Open Gate R23](BUILD.md)** is a PC model. TEST 3 does not include the Open Gate module. **Do not install R23 on a camera or copy it to SD.** No installation image is distributed here.
 
 [Русский](README.ru.md) · [All stages](HISTORY.md) · [R23 and QEMU builds](BUILD.md) · [Bench 30](lab/bench30/README.md) · [CI runs](https://github.com/n510z/z30-open-gate/actions)
 
 **[Two-input Windows and macOS build](BUILD.md#build-r23-from-two-local-inputs) · [Sensor tests and results](sensor-tests/README.md) · [Future tests, Z5 and Z6](sensor-tests/NEXT.md) · [Z50 app and 13 tests](https://github.com/n510z/z50-open-gate/blob/main/sensor-tests/ya/README.md)**
 
-[The PC builder](build_lab.py) regenerates the intermediate image from C1.20, builds the core and five modules and tests both boot orders. The Z50 YA file supplies reference data and tables. **Without firmware**, run `py -3.12 sensor-tests/compare.py` on Windows or `python3.12 sensor-tests/compare.py` on macOS.
+[The R23 PC builder](build_lab.py) regenerates the intermediate image from C1.20, builds the core and five modules and tests both boot orders. The Z50 YA file supplies reference data and tables. **Without firmware**, run `py -3.12 sensor-tests/compare.py` on Windows or `python3.12 sensor-tests/compare.py` on macOS.
 
 **Z50 input test.** All 1,920 bytes of the 24 Z50 YA mode records match S112. With no third bank, both direct runs stop before recording with status codes 0, 0, 1. A modeled selector and a 16-byte dummy third-bank entry allow four REC/STOP cycles. [Details and limits](lab/bench30/README.md).
 
@@ -42,7 +45,7 @@ Each run creates a folder under `.local/reports/`. In Finder, press **⌘⇧.** 
 - **LUTTEST.TXT** lists checks, 17 looks across 16 slots, profiles and register values during recording and after STOP. Look 17 replaces slot 16. By default the test checks 34 archived NV12/NV16 results. YF4 `SKIP` means you did not supply local LUT files.
 - **Z30TEST.JSON** includes three menu snapshots, traces, queues, registers, frame data, Z50 comparisons, test results and skipped checks. The snapshots show idle host state.
 
-[Diagnostics](diagnose.py) invokes [Save snapshot](diag/menu.c) through a host SDK test. A receiver queues the snapshot so the menu callback does no file I/O. The pinned SDK exposes only a read operation via [wl.file](lab/sdk-include/wl_services.h#L25-L33). Saving a report on the camera's SD card remains unimplemented.
+[Diagnostics](diagnose.py) invokes [Save snapshot](diag/menu.c) through a host SDK test. A receiver queues the snapshot so the menu callback does no file I/O. The pinned SDK exposes only a read operation via [wl.file](lab/sdk-include/wl_services.h#L25-L33). This menu has no physical SD report writer. The separate [OG CHECK app](og-check/README.md) uses the WL.CFG settings service for two short records.
 
 The [virtual card adapter](diag/card.h) defers the last snapshot to `A:\Z30\Z30TEST.BIN` until recording is idle. [Tests](tests/card.c) use in-memory file services and cover open failure, short write and close failure. The record contains 22 little-endian 32-bit integers in the same order as the report's `plans` fields. No physical SD test has been performed.
 

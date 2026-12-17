@@ -20,6 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python og-check/verify.py
       - run: python sensor-tests/compare.py
       - run: python tests/bank.py
       - run: python diagnose.py

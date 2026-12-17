@@ -2,6 +2,8 @@
 
 [Home](README.md) · [Русский](BUILD.ru.md)
 
+**For OG CHECK 1.1** use the [TEST 3 build guide](og-check/BUILD.md). It uses Wonder Lantern v0.8.2 in `private/wl-082`. The R23 lab below uses a different SDK revision.
+
 **PC only. Do not install on a camera.** Start with the short instructions on the home page. Run everything below from the repository root.
 
 ## Check MOV files and C code

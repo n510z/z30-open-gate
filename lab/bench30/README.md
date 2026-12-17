@@ -2,6 +2,8 @@
 
 **PC only. Never install on a camera.** [Русский](README-RU.md) · [Run locally](../../README.md) · [R23 module](../r23/og.c) · [Runner](s112.py) · [Manifest](verified.json)
 
+See [OG CHECK 1.1](../../og-check/README.md) for testing assumptions about Drive, Bank 3 and buffer counts in normal modes.
+
 A Z50 YA sample agreed byte for byte with the previous S112 measurement in 24 mode records and eight calibration blocks. The 1,920 mode bytes also match the [published S22 data](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/hardware-inputs/sensor-modes-s22.json). Only the mode records are used here. Individual calibration files remain private. This is a partial Z50 measurement, not a Z30 WLC1 file.
 
 | Input | Observation |

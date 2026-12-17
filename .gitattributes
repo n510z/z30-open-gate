@@ -2,3 +2,5 @@
 * -text
 *.mov binary
 *.png binary
+# Keep the original TEST 3 source hash across systems.
+og-check/ogcheck.c whitespace=cr-at-eol

@@ -2,6 +2,8 @@
 
 [Home](README.md) · [Русский](HISTORY.ru.md) · [Build](BUILD.md)
 
+[TEST 3 and OG CHECK 1.1](og-check/README.md) · [17 ARM scenarios](og-check/BUILD.md) · [Synthetic results](og-check/evidence.json)
+
 PC only. The archive retains original lab notes in Russian, with English summaries, scripts and evidence. Use the current top-level instructions for the public checkout.
 
 ## Module history
