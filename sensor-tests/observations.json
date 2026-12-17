@@ -1,0 +1,26 @@
+{
+  "model": "Nikon Z50",
+  "firmware": "C2.60 YA",
+  "physical_bodies": 1,
+  "reports": [
+    "SNS1",
+    "SNP1"
+  ],
+  "bytes_per_file": 182944,
+  "header_bytes": 32,
+  "mode_rows": 24,
+  "bytes_per_row": 80,
+  "calibration_blocks": 8,
+  "bytes_per_block": 22624,
+  "payload_bytes": 182912,
+  "changed_rows": 0,
+  "changed_calibration_blocks": 0,
+  "match_S112": true,
+  "checksums_valid": true,
+  "reads_per_region_SNP1": 2,
+  "normal_completion_SNP1": "reported by owner for one run",
+  "mode_table_sha256": "643ac2f004ce4a2ac992d0981faea20123b6d54edb5c9d132bb78499d5b1a958",
+  "third_bank_sampled": false,
+  "z30_physical_test": false,
+  "scope": "Aggregate observations. Original logs and calibration remain private."
+}

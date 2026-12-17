@@ -29,3 +29,6 @@ lab/Z30-*/alternate/
 lab/bench30/runs/
 lab/temp-s112-*/
 *.LOG
+
+*.fixture
+Z50-SNP1-*/

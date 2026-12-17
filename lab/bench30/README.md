@@ -12,7 +12,7 @@ A Z50 YA sample agreed byte for byte with the previous S112 measurement in 24 mo
 
 The test leaves all mode bytes unchanged. It models lookup index 7, size 8 halfwords, and 16 zero bytes at a virtual address. This exercises the control flow only. The imagery and H.264 are synthetic. The [sequence](../bench19/sequence.py) still contains 33 marker packets. Nothing here measures physical timing, calibration quality, focus or SD I/O.
 
-Run `python lab/bench30/s112.py` for the table check and `python verify.py --video` for replay. With the complete private lab, `--run direct` reproduces the failure. `--run model --order 1` and `--run model --order 2` generate the two successful traces. The local scripts require the R4 files, R22 core, R23 working kit and SDK.
+Run `python lab/bench30/s112.py` for the table and `python verify.py --video` for archived movies. Repeat both refusals and all four synthetic recordings using the [two-input build](../../BUILD.md) with `--run --save`. It regenerates R4 automatically. [Two Z50 measurements](../../sensor-tests/README.md) · [Next experiments](../../sensor-tests/NEXT.md).
 
 [25p first](boot-1/capture.json) · [29.97p first](boot-2/capture.json) · [R22 baseline](../bench29/README.md)
 

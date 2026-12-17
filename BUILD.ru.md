@@ -48,34 +48,52 @@ python3.12 -m venv .venv
 
 `--full` компилирует шесть объектов в `.local/arm-objects`, запускает изолированный тест Stock в Unicorn и проверяет MOV. Для проверки своих 17 YF4 добавьте `--luts путь_к_каталогу`, где находятся `Z30/LUT` и `alternate/replace-slot-16`. Флаг `--cmos путь_к_WL-CMOS.BIN` проверяет заголовок, сумму и четыре прямоугольника WLC1 v2. Данные S112 и журнал SNS1 другой структуры.
 
-## Сверка сборки R23 по SHA-256
+## Сборка R23 из двух локальных файлов
 
-Необязательно. Нужны Git, Arm GCC и три собственных файла в `private/`. В обычном клоне их нет. Не подставляйте вместо EG209020.BIN контейнер от Nikon. Это конкретный лабораторный вариант preview из R4. Без него остановитесь на тестах выше.
+**Результат — стенд для ПК. Не устанавливать на камеру.** [Сборщик](build_lab.py) заново создаёт промежуточный образ R4, ядро R22 и пять модулей. Готовый образ R4 искать не нужно. Для [простых тестов](sensor-tests/README.ru.md) можно пропустить этот раздел.
+
+1. Распакуйте [исходники](https://github.com/n510z/z30-open-gate/archive/refs/heads/main.zip) в короткий путь. Откройте терминал в каталоге с `build_lab.py`. Создайте в нём папку `private`.
+2. Поместите туда свой [оригинальный файл Nikon Z30 C1.20](https://downloadcenter.nikonimglib.com/en/download/fw/556.html) под именем `Z_30_0120.bin`.
+3. По [инструкции Z50 YA](https://github.com/n510z/z50-open-gate/blob/main/README.ru.md) соберите YA на ПК. Скопируйте из результата `SD-card/EG1630YA.BIN` в `private`. Сборщик берёт из YA таблицы предпросмотра и 30p. Обновлять ни одну камеру не требуется. Не подменяйте YA файлом XZ.
+4. Установите Git, Python 3.12 и [Arm GNU Toolchain](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads) с `arm-none-eabi-gcc` в PATH. Эталонная версия xPack 15.2.1-1.1. Скачайте SDK командами ниже один раз. При повторной сборке пропустите git clone. Рабочее дерево SDK должно быть чистым.
+
+### Windows · PowerShell
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-lab.txt
+git clone https://github.com/WonderLantern/wonder-lantern-z30.git private/sdk
+git -C private/sdk checkout --detach 7f42b91b0904a80b478c8706805500ebcaa93b0f
+arm-none-eabi-gcc --version
+.\.venv\Scripts\python.exe -B build_lab.py --run --save
+```
+
+### macOS · Terminal
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements-lab.txt
+git clone https://github.com/WonderLantern/wonder-lantern-z30.git private/sdk
+git -C private/sdk checkout --detach 7f42b91b0904a80b478c8706805500ebcaa93b0f
+arm-none-eabi-gcc --version
+.venv/bin/python -B build_lab.py --run --save
+```
+
+### SHA-256
 
 | File | SHA-256 |
 |---|---|
 | Z_30_0120.bin | `1a5449ef505f1f347ed4e066a6a3f588ea542240680e83f4ebcae3b16da3434a` |
-| EG209020.BIN | `7413ca700b9839d62981030b95fe9e0c29d3cefa6116663b7880c25e1e1da7dd` |
 | EG1630YA.BIN | `9f2e6e8975db9da71ddf1c17e400897c24821709c1e769c7a0ee1841126ba139` |
+| EG209020.BIN (intermediate) | `7413ca700b9839d62981030b95fe9e0c29d3cefa6116663b7880c25e1e1da7dd` |
 
-```sh
-git clone https://github.com/WonderLantern/wonder-lantern-z30.git private/sdk
-git -C private/sdk checkout --detach 7f42b91b0904a80b478c8706805500ebcaa93b0f
-```
+### Что будет на выходе
 
-```powershell
-# Windows
-.\.venv\Scripts\python.exe -m pip install -r requirements-lab.txt
-.\.venv\Scripts\python.exe rebuild.py private private/sdk
-```
-
-```sh
-# macOS
-.venv/bin/python -m pip install -r requirements-lab.txt
-.venv/bin/python rebuild.py private private/sdk
-```
-
-Ядро берётся из R22. [Сборщик](rebuild.py) проверяет хеши ядра, модуля R23 и 44 точки подключения по [манифесту](lab/r23/build.json). Временные файлы удаляются. Проверено на Windows. Для этой части на Mac могут понадобиться совместимые сборки Keystone и Arm GCC. Полное создание новых трасс также требует прежнего набора R4, исходных LUT и окружения лаборатории. Исторические `check-*.ps1` ссылаются на исходные журналы, образы и локальные пути.
+- Без параметров проверяются сборка, хеши и [44 точки подключения](lab/r23/build.json). `--run` запускает обе очередности профилей и сравнивает результаты с [эталонами](lab/bench30/README-RU.md). `--save` сохраняет отдельный архив `.local/r23-…/R23-PC-ONLY.zip`. В конце программа печатает полный путь. В macOS для отображения скрытых папок нажмите ⌘⇧.
+- Внутри находятся файлы модели с расширением .fixture, отчёт, загрузчик, ядро, сетки, Snake, Level, Dendy с собственным тестовым картриджем и Open Gate. Не переименовывайте файлы и не копируйте их на карту. Архив содержит локально созданные производные образы. Не публикуйте его.
+- Ожидайте два сообщения `PASS direct control` со статусом 0, 0, 1. Так воспроизводится отказ без третьего банка. Затем для каждого порядка должна пройти проверка `PASS regenerated synthetic boot`. Итог — `PASS R23 PC build`. Настоящие 17 LUT проверяются отдельно через `diagnose.py --luts`. В архив сборщика они не входят.
+- Полный прогон подтверждён на Windows. На macOS проверяйте версии Keystone, GCC и кодека. Другой компилятор или кодек может дать другой хеш. Не отключайте проверки. Если нет двух файлов, выполните `verify.py` и `sensor-tests/compare.py`. Это проверит опубликованные результаты.
+- Старый [rebuild.py](rebuild.py) оставлен для сверки при наличии готового R4. [Методика сравнения](sensor-tests/README.ru.md) · [Следующие опыты](sensor-tests/NEXT.ru.md).
 
 ## Эмулятор
 

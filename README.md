@@ -4,6 +4,10 @@
 
 [Русский](README.ru.md) · [All stages](HISTORY.md) · [R23 and QEMU builds](BUILD.md) · [Bench 30](lab/bench30/README.md) · [CI runs](https://github.com/n510z/z30-open-gate/actions)
 
+**[Two-input Windows and macOS build](BUILD.md#build-r23-from-two-local-inputs) · [Sensor tests and results](sensor-tests/README.md) · [Future tests, Z5 and Z6](sensor-tests/NEXT.md) · [Z50 app and 13 tests](https://github.com/n510z/z50-open-gate/blob/main/sensor-tests/ya/README.md)**
+
+[The PC builder](build_lab.py) regenerates the intermediate image from C1.20, builds the core and five modules and tests both boot orders. The Z50 YA file supplies reference data and tables. **Without firmware**, run `py -3.12 sensor-tests/compare.py` on Windows or `python3.12 sensor-tests/compare.py` on macOS.
+
 **Z50 input test.** All 1,920 bytes of the 24 Z50 YA mode records match S112. With no third bank, both direct runs stop before recording with status codes 0, 0, 1. A modeled selector and a 16-byte dummy third-bank entry allow four REC/STOP cycles. [Details and limits](lab/bench30/README.md).
 
 ## Start here
